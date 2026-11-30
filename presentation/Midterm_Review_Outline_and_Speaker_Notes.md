@@ -75,18 +75,18 @@ This 6-slide presentation is tailored specifically for the mid-term review commi
 ---
 
 ### Slide 4: Baseline Implementation: What Has Been Done (50% Milestone)
-- **Module 1: Multi-Format Enterprise Corpus & Datasets (100% Implemented):**
+- **Module 1: Multi-Format Enterprise Corpus & Datasets:**
   - Synthesized realistic, production-grade corporate policies across 5 departments: HR, IT, Finance, Operations, Legal.
   - Multi-format ingestion: `.json`, `.jsonl`, `.csv`, `.parquet`, `.docx`, `.pdf`, `.txt` totaling 52 structured clauses.
   - Built unified document parser in `src/ingestion/parser.py`.
-- **Module 2: Pre-Retrieval RBAC Security Isolation Engine (100% Implemented):**
+- **Module 2: Pre-Retrieval RBAC Security Isolation Engine:**
   - Engineered 5 distinct personas in `src/rbac/access_control.py`: Employee, HR Specialist, Finance Auditor, IT Admin, Legal Counsel.
   - Enforces pre-retrieval namespace masking with 0% privilege escalation.
-- **Module 3: Section-Preserving Document Chunking Pipeline (100% Implemented):**
+- **Module 3: Section-Preserving Document Chunking Pipeline:**
   - Replaced naive sliding windows with clause-aware hierarchical chunking.
   - Preserves tables, monetary figures ($50,000 threshold), and SLA timelines intact.
   - Retains immutable provenance metadata: `[Doc ID, Department, Section, Effective Date]`.
-- **Module 4: Dual-Stage Hybrid Baseline & Evaluation Harness (100% Implemented):**
+- **Module 4: Dual-Stage Hybrid Baseline & Evaluation Harness:**
   - Dense semantic search (384-d `all-MiniLM-L6-v2`) + BM25 Okapi lexical inverted index.
   - Implemented Reciprocal Rank Fusion ($RRF = \sum \frac{1}{60 + \text{rank}}$).
   - Formulated 50 ground-truth QA evaluation queries in `src/evaluation/benchmark.py`.

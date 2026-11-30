@@ -409,75 +409,70 @@ def create_guide_midterm_deck(output_pptx_path: str):
 
     done_items = [
         ("Module 1: Multi-Format Enterprise Corpus & Datasets",
-         "STATUS: 100% IMPLEMENTED & COMMITTED",
+         ACCENT_CYAN,
          [
              ("5 Core Departments:", "Created realistic, structured corporate policies for HR, IT, Finance, Operations, Legal."),
              ("7 File Formats:", "Integrated .json, .jsonl, .csv, .parquet, .docx, .pdf, and .txt files with schema validation."),
              ("52 Clause Documents:", "Total of 52 verified clauses covering reimbursement, PTO, SLAs, NDA, and incident response."),
              ("Unified Ingestion:", "Developed unified parser in src/ingestion/parser.py with metadata normalization.")
          ],
-         Inches(0.8), Inches(1.7), Inches(5.7), Inches(2.5), ACCENT_CYAN),
+         Inches(0.8), Inches(1.7), Inches(5.7), Inches(2.5)),
 
         ("Module 2: Pre-Retrieval RBAC Security Isolation Engine",
-         "STATUS: 100% IMPLEMENTED & TESTED",
+         ACCENT_BLUE,
          [
              ("Persona Access Hierarchy:", "Engineered 5 distinct personas (Employee, HR Specialist, Finance Auditor, IT Admin, Legal)."),
              ("Zero-Leakage Guarantee:", "Security filter purges unauthorized policy chunks at index time before vector similarity."),
              ("Cross-Tenant Isolation:", "Prevents unauthorized employees from discovering executive compensation or confidential filings."),
              ("Production Security:", "Tested against 50 queries with zero privilege escalation or metadata leakage.")
          ],
-         Inches(6.8), Inches(1.7), Inches(5.7), Inches(2.5), ACCENT_BLUE),
+         Inches(6.8), Inches(1.7), Inches(5.7), Inches(2.5)),
 
         ("Module 3: Section-Preserving Document Chunking Pipeline",
-         "STATUS: 100% IMPLEMENTED & VERIFIED",
+         ACCENT_GREEN,
          [
              ("Hierarchical Chunking:", "Replaced naive sliding-window token slicing with section- and clause-preserving boundaries."),
              ("Table & Numeric Preservation:", "Preserves reimbursement thresholds ($50,000, 48-hr SLA) without mid-token severing."),
              ("Provenance Metadata:", "Every chunk retains [Document ID, Department, Section Title, Effective Date]."),
              ("Deterministic Indexing:", "Guarantees exact citation grounding [Doc ID, Section, Date] during synthesis.")
          ],
-         Inches(0.8), Inches(4.35), Inches(5.7), Inches(2.5), ACCENT_GREEN),
+         Inches(0.8), Inches(4.35), Inches(5.7), Inches(2.5)),
 
         ("Module 4: Dual-Stage Hybrid Baseline & Evaluation Harness",
-         "STATUS: 100% IMPLEMENTED & BENCHMARKED",
+         ACCENT_AMBER,
          [
              ("Dense Vector Index:", "Implemented 384-dimensional dense semantic search using sentence-transformers (all-MiniLM-L6-v2)."),
              ("BM25 Okapi Lexical Index:", "Implemented inverted index BM25 lexical retriever for exact code and token matching."),
              ("Reciprocal Rank Fusion (RRF):", "Fused dense + sparse candidate scores with k=60 constant to produce unified rankings."),
              ("50-Query Benchmark Suite:", "Formulated 50 ground-truth QA evaluation queries across all 5 departments.")
          ],
-         Inches(6.8), Inches(4.35), Inches(5.7), Inches(2.5), ACCENT_AMBER)
+         Inches(6.8), Inches(4.35), Inches(5.7), Inches(2.5))
     ]
 
-    for title, status, points, left, top, w, h, col in done_items:
+    for title, col, points, left, top, w, h in done_items:
         add_card(s4, left, top, w, h, border_color=col)
-        tb = s4.shapes.add_textbox(left + Inches(0.2), top + Inches(0.12), w - Inches(0.4), h - Inches(0.24))
+        tb = s4.shapes.add_textbox(left + Inches(0.2), top + Inches(0.14), w - Inches(0.4), h - Inches(0.28))
         tf = tb.text_frame
         tf.word_wrap = True
 
         p0 = tf.paragraphs[0]
         p0.text = title
-        p0.font.size = Pt(12)
+        p0.font.size = Pt(12.5)
         p0.font.bold = True
-        p0.font.color.rgb = TEXT_WHITE
-
-        p_st = tf.add_paragraph()
-        p_st.text = f"✔ {status}"
-        p_st.font.size = Pt(9)
-        p_st.font.bold = True
-        p_st.font.color.rgb = col
-        p_st.space_after = Pt(3)
+        p0.font.color.rgb = col
 
         for p_label, p_text in points:
             p_pt = tf.add_paragraph()
-            p_pt.space_after = Pt(2)
+            p_pt.space_before = Pt(4)
             r1 = p_pt.add_run()
             r1.text = f"• {p_label} "
             r1.font.bold = True
-            r1.font.size = Pt(8.8)
+            r1.font.size = Pt(9.0)
             r1.font.color.rgb = TEXT_WHITE
             r2 = p_pt.add_run()
             r2.text = p_text
+            r2.font.size = Pt(9.0)
+            r2.font.color.rgb = TEXT_LIGHT
             r2.font.size = Pt(8.8)
             r2.font.color.rgb = TEXT_LIGHT
 
