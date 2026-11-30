@@ -249,12 +249,15 @@ Visit the GitHub Pages deployment directly in any browser:
 ├── docs/
 │   └── index.html                # Standalone SPA for permanent GitHub Pages live demo
 ├── presentation/
+│   ├── Adaptive_Corporate_RAG_Midterm_Progress_Presentation.pptx  # 15-slide Mid-Term Review (50% Milestone) deck
+│   ├── Midterm_Review_Outline_and_Speaker_Notes.md                # Mid-term guide review speaker notes & transcript
 │   ├── Adaptive_Corporate_RAG_Framework_Final_Presentation.pptx  # 18-slide executive deck
 │   └── Presentation_Outline_and_Speaker_Notes.md                 # Defense notes
 ├── scripts/
-│   ├── build_datasets.py         # Compiles JSON, CSV, Parquet, DOCX, PDF datasets
-│   ├── generate_presentation.py  # Python script generating the 18-slide PPTX
-│   └── run_evaluation.py         # 50-query Benchmark evaluation script
+│   ├── build_datasets.py                  # Compiles JSON, CSV, Parquet, DOCX, PDF datasets
+│   ├── generate_midterm_presentation.py   # Generates 15-slide Mid-Term review PPTX
+│   ├── generate_presentation.py           # Generates 18-slide Final presentation PPTX
+│   └── run_evaluation.py                  # 50-query Benchmark evaluation script
 ├── src/
 │   ├── rbac/
 │   │   └── access_control.py     # Role-Based Access Control pre-filtering engine
@@ -284,10 +287,16 @@ Visit the GitHub Pages deployment directly in any browser:
 
 ---
 
-## 📑 Presentation & Slide Deck
-An executive-ready, 18-slide widescreen (16:9) PowerPoint presentation is included directly in this repository:
-- **File:** [`presentation/Adaptive_Corporate_RAG_Framework_Final_Presentation.pptx`](presentation/Adaptive_Corporate_RAG_Framework_Final_Presentation.pptx)
-- **Speaker Notes & Transcript:** [`presentation/Presentation_Outline_and_Speaker_Notes.md`](presentation/Presentation_Outline_and_Speaker_Notes.md)
+## 📑 Presentations & Defense Slide Decks
+
+Executive-ready, 16:9 widescreen PowerPoint presentation decks are included directly in this repository for academic reviews:
+1. **Mid-Term Review (50% Half Work Completed) Presentation:**
+   - **PPTX File:** [`presentation/Adaptive_Corporate_RAG_Midterm_Progress_Presentation.pptx`](presentation/Adaptive_Corporate_RAG_Midterm_Progress_Presentation.pptx) (15 Slides)
+   - **Speaker Transcript & Guide Q&A:** [`presentation/Midterm_Review_Outline_and_Speaker_Notes.md`](presentation/Midterm_Review_Outline_and_Speaker_Notes.md)
+   - *Tailored specifically for presenting progress to your project guide / evaluation committee.*
+2. **Final Project Defense Presentation:**
+   - **PPTX File:** [`presentation/Adaptive_Corporate_RAG_Framework_Final_Presentation.pptx`](presentation/Adaptive_Corporate_RAG_Framework_Final_Presentation.pptx) (18 Slides)
+   - **Speaker Transcript & Defense Notes:** [`presentation/Presentation_Outline_and_Speaker_Notes.md`](presentation/Presentation_Outline_and_Speaker_Notes.md)
 
 ---
 
