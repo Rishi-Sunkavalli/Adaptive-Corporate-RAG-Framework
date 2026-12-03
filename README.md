@@ -143,17 +143,15 @@ $$A_a \leftarrow A_a + x x^T, \quad b_a \leftarrow b_a + r x$$
 
 This project provides authentic enterprise knowledge datasets compiled across **5 corporate departments** and published in multiple industry-standard data formats:
 
-### 1. Structured Dataset Artifacts (`data/datasets/`)
-- **`enterprise_knowledge_corpus.json` & `.jsonl`:** Complete enterprise knowledge base with structured metadata (`doc_id`, `department`, `title`, `category`, `security_clearance`, `version`, `effective_date`, `owner`, `sections`, `key_entities`).
-- **`enterprise_kb_dataset.csv`:** Flattened tabular dataset containing 52 policy clauses, section headings, text, key entities, and word counts.
-- **`enterprise_kb_dataset.parquet`:** High-performance columnar Apache Parquet dataset for scalable analytics and embeddings.
-- **`qa_benchmark_dataset.json` & `.csv`:** 50 gold-annotated corporate evaluation queries with ground-truth document IDs, sections, expected facts, required roles, and optimal retrieval configurations.
-- **Departmental Subsets (`data/datasets/departments/`):**
-  - `hr_policies_dataset.json`
-  - `it_policies_dataset.json`
-  - `finance_policies_dataset.json`
-  - `operations_policies_dataset.json`
-  - `legal_policies_dataset.json`
+### 1. Structured Dataset Artifacts (`data/datasets/` — Strictly CSV)
+- **`enterprise_kb_dataset.csv`:** Master tabular CSV dataset containing 52 policy clauses across 14 documents (`doc_id`, `department`, `title`, `category`, `security_clearance`, `version`, `effective_date`, `owner`, `allowed_roles`, `section_number`, `section_title`, `content`, `key_entities`, `word_count`).
+- **`qa_benchmark_dataset.csv` & `test_queries.csv`:** 50 gold-annotated corporate evaluation queries in CSV format with ground-truth document IDs, sections, expected facts, required roles, and optimal retrieval configurations.
+- **Departmental CSV Subsets (`data/datasets/departments/`):**
+  - `hr_policies_dataset.csv` (14 rows)
+  - `it_policies_dataset.csv` (11 rows)
+  - `finance_policies_dataset.csv` (12 rows)
+  - `operations_policies_dataset.csv` (9 rows)
+  - `legal_policies_dataset.csv` (6 rows)
 
 ### 2. Multi-Format Native Documents (`data/documents/`)
 All policy manuals are also compiled into genuine enterprise formats:
@@ -230,15 +228,11 @@ Visit the GitHub Pages deployment directly in any browser:
 │   └── app.py                    # Streamlit interactive application & Datasets Explorer
 ├── data/
 │   ├── benchmark_results.json    # Full empirical benchmark metrics & logs (50 queries)
-│   ├── test_queries.json         # 50 curated benchmark queries with ground truth
-│   ├── datasets/                 # Production-Grade Multi-Format Enterprise Datasets
-│   │   ├── enterprise_knowledge_corpus.json   # Full unified corpus (14 documents)
-│   │   ├── enterprise_knowledge_corpus.jsonl  # JSON Lines streaming dataset
-│   │   ├── enterprise_kb_dataset.csv          # Flat tabular dataset (52 clauses)
-│   │   ├── enterprise_kb_dataset.parquet      # Columnar Apache Parquet dataset
-│   │   ├── qa_benchmark_dataset.json          # 50 gold-annotated benchmark QA pairs
-│   │   ├── qa_benchmark_dataset.csv           # Benchmark QA in tabular CSV
-│   │   └── departments/                       # Domain-specific JSON datasets (HR, IT, Finance, Ops, Legal)
+│   ├── test_queries.csv          # 50 curated benchmark queries in CSV format
+│   ├── datasets/                 # Structured Enterprise CSV Datasets
+│   │   ├── enterprise_kb_dataset.csv          # Master tabular CSV dataset (52 clauses)
+│   │   ├── qa_benchmark_dataset.csv           # 50 gold-annotated benchmark QA pairs (CSV)
+│   │   └── departments/                       # Domain-specific CSV datasets (HR, IT, Finance, Ops, Legal)
 │   ├── documents/                # Multi-Format Native Enterprise Files
 │   │   ├── HR/                   # DOCX, PDF, and TXT files
 │   │   ├── IT/                   # DOCX, PDF, and TXT files

@@ -4,10 +4,10 @@ Generates a focused, high-contrast 6-slide 16:9 widescreen PowerPoint deck tailo
 for presenting initial 25% project progress to the Project Guide / Review Committee:
   Slide 1: Title Slide (Review 1 • 25% Completion Milestone)
   Slide 2: Problem Statement & Industrial Challenges
-  Slide 3: Proposed Adaptive Approach & System Architecture
-  Slide 4: Work Completed So Far (~25% Milestone)
-  Slide 5: Completed Multi-Format Enterprise Corpus Summary
-  Slide 6: Remaining Work & Execution Plan (25% -> 100%)
+  Slide 3: Dataset Source, Collection Approach & CSV Engineering (No JSON)
+  Slide 4: Proposed RL Algorithm (Disjoint LinUCB Bandit) & System Approach
+  Slide 5: Work Completed (~25%) & Departmental CSV Corpus Summary
+  Slide 6: Remaining Work & Execution Roadmap (25% -> 100%)
 
 Features explicit dark fills on all table cells and pure white / high-contrast accent
 typography to guarantee complete legibility across all viewers.
@@ -32,6 +32,7 @@ ACCENT_CYAN = RGBColor(6, 182, 212)      # Cyan #06B6D4
 ACCENT_GREEN = RGBColor(16, 185, 129)    # Emerald #10B981
 ACCENT_AMBER = RGBColor(245, 158, 11)    # Amber #F59E0B
 ACCENT_RED = RGBColor(248, 113, 113)     # Coral Red #F87171
+ACCENT_PURPLE = RGBColor(168, 85, 247)   # Purple #A855F7
 
 # High-Contrast Text Colors
 TEXT_WHITE = RGBColor(255, 255, 255)     # Pure White
@@ -84,7 +85,7 @@ def create_25percent_deck(output_pptx_path: str):
         ft_box = slide.shapes.add_textbox(Inches(0.8), Inches(7.05), Inches(11.733), Inches(0.3))
         tf_ft = ft_box.text_frame
         p_ft = tf_ft.paragraphs[0]
-        p_ft.text = "Adaptive Corporate RAG Framework • Project Progress Review 1 (25% Completion) • Candidate: Rishi Sunkavalli"
+        p_ft.text = "Adaptive Corporate RAG Framework • Progress Review 1 (25% Completion) • Candidate: Rishi Sunkavalli"
         p_ft.font.size = Pt(8.5)
         p_ft.font.color.rgb = TEXT_MUTED
 
@@ -136,7 +137,7 @@ def create_25percent_deck(output_pptx_path: str):
     p_sub.space_before = Pt(8)
 
     p_phase = tf_t.add_paragraph()
-    p_phase.text = "Stage 1 (25% Done): Problem Formulation, System Design, Multi-Format Datasets & Unified Ingestion"
+    p_phase.text = "Stage 1 (25% Done): Problem Formulation, CSV Dataset Sourcing, LinUCB RL Design & Unified Ingestion"
     p_phase.font.size = Pt(11.5)
     p_phase.font.italic = True
     p_phase.font.color.rgb = TEXT_LIGHT
@@ -177,17 +178,17 @@ def create_25percent_deck(output_pptx_path: str):
     tf_sc.word_wrap = True
 
     p_sc_title = tf_sc.paragraphs[0]
-    p_sc_title.text = "Review 1 Presentation Scope (~25% Work)"
+    p_sc_title.text = "Review 1 Presentation Agenda (~25% Work)"
     p_sc_title.font.size = Pt(13)
     p_sc_title.font.bold = True
     p_sc_title.font.color.rgb = ACCENT_GREEN
 
     agenda_points = [
-        ("1. Problem Statement", "Limitations of fixed-parameter RAG across corporate silos."),
-        ("2. Proposed Approach", "Adaptive LinUCB Bandit + Pre-Retrieval RBAC + Hybrid RRF."),
-        ("3. Work Completed (25%)", "Literature gap, 5-dept dataset creation, & unified ingestion."),
-        ("4. Corpus Breakdown", "Verified 52-clause multi-format dataset & 50-query QA schema."),
-        ("5. Remaining Work (75%)", "Roadmap covering retrieval baseline, RL training, & UI.")
+        ("1. Problem Statement", "Limitations of fixed-parameter RAG in enterprise silos."),
+        ("2. Dataset Origin & CSV Format", "Where corporate policy data is sourced & CSV dataset structure."),
+        ("3. Proposed RL Algorithm", "Why Disjoint LinUCB Contextual Bandit is used for RAG tuning."),
+        ("4. Completed Work (25%)", "CSV corpus creation, unified parser & 7-role RBAC design."),
+        ("5. Remaining Work (75%)", "Roadmap covering hybrid retrieval, bandit training & UI.")
     ]
     for item, desc in agenda_points:
         p = tf_sc.add_paragraph()
@@ -225,9 +226,9 @@ def create_25percent_deck(output_pptx_path: str):
 
     bullets1 = [
         ("Static Retrieval Parameters:", "Conventional RAG fixes top-k (e.g., k=5) and similarity cutoffs uniformly for every user query."),
-        ("Context Dilution (Simple Queries):", "Direct factual lookups ('What is the notice period?') retrieve redundant text that inflates token cost."),
+        ("Context Dilution (Simple Queries):", "Direct factual lookups ('What is the annual leave?') retrieve redundant text that inflates token cost."),
         ("Context Starvation (Complex Queries):", "Multi-department comparative policies get truncated at k=5, omitting crucial compliance clauses."),
-        ("Identified Gap:", "One static k cannot simultaneously satisfy brief lookups and complex multi-clause queries.")
+        ("Identified Gap:", "One static k cannot simultaneously satisfy brief lookups and complex multi-clause synthesis.")
     ]
     for b_title, b_desc in bullets1:
         p_b = tf1.add_paragraph()
@@ -255,10 +256,10 @@ def create_25percent_deck(output_pptx_path: str):
     p.font.color.rgb = ACCENT_AMBER
 
     bullets2 = [
-        ("Format Heterogeneity:", "Corporate documents span fragmented formats: DOCX handbooks, PDF manuals, CSV logs, JSON, and Parquet."),
-        ("Semantic Boundary Breaks:", "Naive fixed-token slicing splits tabular approval thresholds (e.g., '$50,000 limit') across chunks."),
-        ("RBAC Access Vulnerabilities:", "Indexing all departments globally risks exposing restricted Finance or Legal contracts to unauthorized staff."),
-        ("Security Need:", "Role-Based Access Control (RBAC) must isolate documents before retrieval similarity scoring.")
+        ("Departmental Silos:", "Corporate guidelines live across separated HR, Finance, IT, Operations, and Legal repositories."),
+        ("Numeric & Clause Fracturing:", "Naive token slicing splits tabular approval limits (e.g., '$50,000 CapEx limit') across chunks."),
+        ("RBAC Access Vulnerabilities:", "Indexing all departments globally risks exposing confidential Legal MSAs or CapEx audits to junior staff."),
+        ("Security Need:", "Role-Based Access Control (RBAC) must isolate documents BEFORE retrieval similarity scoring.")
     ]
     for b_title, b_desc in bullets2:
         p_b = tf2.add_paragraph()
@@ -280,16 +281,16 @@ def create_25percent_deck(output_pptx_path: str):
     tf3.word_wrap = True
 
     p = tf3.paragraphs[0]
-    p.text = "3. Latency Cost & Research Goal"
+    p.text = "3. Cost Overhead & Research Goal"
     p.font.size = Pt(14)
     p.font.bold = True
     p.font.color.rgb = ACCENT_CYAN
 
     bullets3 = [
         ("High Token Waste:", "Over-retrieving context and always running heavy reranking wastes 40%+ LLM prompt tokens."),
-        ("Lack of Online Adaptation:", "Static rule-based routers cannot adapt as query patterns and cost targets evolve."),
-        ("Primary Objective:", "Design an adaptive RL framework that predicts optimal retrieval parameters per query while enforcing RBAC."),
-        ("Target Outcomes:", "Maximize recall across exact codes + semantics while cutting unnecessary token latency.")
+        ("Lack of Online Adaptation:", "Static rule-based routers cannot adapt as query patterns and cost-latency SLAs shift."),
+        ("Primary Objective:", "Design an online RL Contextual Bandit (LinUCB) that chooses retrieval parameters per query."),
+        ("Target Outcomes:", "Maximize recall across exact codes + semantics while minimizing token usage and enforcing RBAC.")
     ]
     for b_title, b_desc in bullets3:
         p_b = tf3.add_paragraph()
@@ -305,181 +306,176 @@ def create_25percent_deck(output_pptx_path: str):
         r2.font.color.rgb = TEXT_LIGHT
 
     # =========================================================================
-    # SLIDE 3: PROPOSED ADAPTIVE APPROACH & SYSTEM ARCHITECTURE
+    # SLIDE 3: DATASET SOURCE, COLLECTION APPROACH & CSV FORMAT (NO JSON)
     # =========================================================================
-    s3 = add_base_slide("Proposed Adaptive Approach & Planned Architecture", "Proposed Methodology")
+    s3 = add_base_slide("Dataset Sourcing, Curation & Tabular CSV Format", "Dataset Provenance & Schema")
 
-    arch_modules = [
-        ("1. Pre-Retrieval RBAC Security Layer",
-         ACCENT_BLUE,
-         [
-             ("Persona Verification:", "Every query carries user role & department context (7 corporate personas)."),
-             ("Index-Time Permission Mask:", "Filters candidate document pool by document access matrix BEFORE search."),
-             ("Zero Unauthorized Leakage:", "Prevents confidential Finance, IT security, or Legal contracts from entering LLM prompts."),
-             ("Provenance Metadata:", "Attaches immutable source fields [Doc ID, Department, Section, Date].")
-         ],
-         Inches(0.8), Inches(1.7), Inches(5.7), Inches(2.5)),
+    # Left Card: Where the dataset is taken from
+    add_card(s3, Inches(0.8), Inches(1.7), Inches(5.7), Inches(5.05), border_color=ACCENT_CYAN)
+    tb_ds1 = s3.shapes.add_textbox(Inches(1.0), Inches(1.88), Inches(5.3), Inches(4.7))
+    tf_ds1 = tb_ds1.text_frame
+    tf_ds1.word_wrap = True
 
-        ("2. Query-Aware State Analyzer",
-         ACCENT_CYAN,
-         [
-             ("Feature Extraction:", "Encodes incoming query into a compact state feature vector s in R^d."),
-             ("Intent Profiling:", "Distinguishes simple factual lookups vs multi-clause comparative or procedural queries."),
-             ("Lexical Signals:", "Measures token count, exact numeric/alphanumeric codes (e.g. 'P1 SLA'), and scope."),
-             ("Low Latency Design:", "Lightweight feature extraction avoiding extra LLM calls prior to retrieval.")
-         ],
-         Inches(6.8), Inches(1.7), Inches(5.7), Inches(2.5)),
+    p = tf_ds1.paragraphs[0]
+    p.text = "Where Is the Dataset Taken From? (Source & Origin)"
+    p.font.size = Pt(13.5)
+    p.font.bold = True
+    p.font.color.rgb = ACCENT_CYAN
 
-        ("3. RL Controller (LinUCB Contextual Bandit)",
+    ds_origin_pts = [
+        ("Why Not Public Benchmarks Alone?", "Public QA datasets (SQuAD, MS MARCO, TriviaQA) lack corporate RBAC clearance tiers, confidential department boundaries, and exact financial SLA figures."),
+        ("Domain-Standard Corporate Templates:", "Policy documents are synthesized and modeled from real-world enterprise SOP standards (SHRM HR Handbooks, ISO-27001 / NIST IT Security SOPs, GAAP Finance Audit rules, BCP/DRP SLA manuals, & GDPR Legal standards)."),
+        ("Multi-Format Source Documents:", "14 master corporate policies compiled as structured DOCX, PDF, and TXT manuals under data/documents/ (52 distinct policy sections/clauses)."),
+        ("Ground-Truth QA Benchmark Design:", "50 corporate queries crafted across 4 difficulty/intent tiers (Factual, Procedural, Comparative, Security Probe) with verified expected_doc_id and expected_facts.")
+    ]
+    for title_pt, desc_pt in ds_origin_pts:
+        p_pt = tf_ds1.add_paragraph()
+        p_pt.space_before = Pt(7)
+        r1 = p_pt.add_run()
+        r1.text = f"• {title_pt}\n  "
+        r1.font.bold = True
+        r1.font.size = Pt(9.5)
+        r1.font.color.rgb = TEXT_WHITE
+        r2 = p_pt.add_run()
+        r2.text = desc_pt
+        r2.font.size = Pt(9.0)
+        r2.font.color.rgb = TEXT_LIGHT
+
+    # Right Card: Strictly CSV Format Architecture
+    add_card(s3, Inches(6.8), Inches(1.7), Inches(5.733), Inches(5.05), border_color=ACCENT_GREEN)
+    tb_ds2 = s3.shapes.add_textbox(Inches(7.0), Inches(1.88), Inches(5.333), Inches(4.7))
+    tf_ds2 = tb_ds2.text_frame
+    tf_ds2.word_wrap = True
+
+    p = tf_ds2.paragraphs[0]
+    p.text = "Structured CSV Dataset Format (Strictly CSV, No JSON)"
+    p.font.size = Pt(13.5)
+    p.font.bold = True
+    p.font.color.rgb = ACCENT_GREEN
+
+    ds_csv_pts = [
+        ("1. Master Knowledge Base CSV:", "data/datasets/enterprise_kb_dataset.csv (52 rows x 14 columns). Flattens every policy clause into structured tabular columns: doc_id, department, title, security_clearance, allowed_roles, section_title, content, key_entities, word_count."),
+        ("2. Departmental Policy CSVs:", "5 isolated CSV datasets under data/datasets/departments/: hr_policies_dataset.csv (14 rows), finance_policies_dataset.csv (12 rows), it_policies_dataset.csv (11 rows), operations_policies_dataset.csv (9 rows), legal_policies_dataset.csv (6 rows)."),
+        ("3. QA Evaluation Benchmark CSV:", "data/datasets/qa_benchmark_dataset.csv & data/test_queries.csv (50 rows x 12 columns): id, query, department, intent, complexity, expected_doc_id, expected_section, expected_facts, min_role, optimal_k, optimal_mode."),
+        ("4. Why CSV Format?", "Clean tabular readability in Pandas/Excel, deterministic schema validation, fast vectorized loading in src/ingestion/parser.py, and zero nested JSON overhead.")
+    ]
+    for title_pt, desc_pt in ds_csv_pts:
+        p_pt = tf_ds2.add_paragraph()
+        p_pt.space_before = Pt(7)
+        r1 = p_pt.add_run()
+        r1.text = f"• {title_pt}\n  "
+        r1.font.bold = True
+        r1.font.size = Pt(9.5)
+        r1.font.color.rgb = TEXT_WHITE
+        r2 = p_pt.add_run()
+        r2.text = desc_pt
+        r2.font.size = Pt(9.0)
+        r2.font.color.rgb = TEXT_LIGHT
+
+    # =========================================================================
+    # SLIDE 4: PROPOSED RL ALGORITHM & ADAPTIVE APPROACH
+    # =========================================================================
+    s4 = add_base_slide("Proposed RL Algorithm: Disjoint LinUCB Contextual Bandit", "Reinforcement Learning Methodology")
+
+    rl_cards = [
+        ("1. RL Algorithm Type: Disjoint LinUCB Bandit",
          ACCENT_AMBER,
          [
-             ("Zero LLM Fine-Tuning:", "Learns parameter selection online without costly backbone weight updates."),
-             ("Dynamic Action Selection:", "Selects optimal tuple (Top-K, Similarity Threshold, Retrieval Mode, Reranker) per query:"),
-             ("Top-K Control:", "Allocates k=3 for factual lookups vs k=8 for deep multi-policy queries."),
-             ("Mode Selection:", "Routes between Dense Vector, BM25 Lexical, or Dual-Stage Hybrid RRF.")
+             ("Algorithm Class:", "Contextual Multi-Armed Bandit — Disjoint Linear Upper Confidence Bound (LinUCB), implemented in src/rl_controller/bandit_agent.py."),
+             ("Why LinUCB vs PPO / DQN?", "Query-by-query retrieval tuning is single-step (stateless between users). LinUCB requires zero GPU replay buffers or costly LLM weight fine-tuning."),
+             ("Closed-Form Online Learning:", "Updates per-arm ridge regression matrices A_a (d x d) and reward vectors b_a (d x 1) in < 1 ms per query."),
+             ("Exploration-Exploitation Balance:", "Selects arm a_t = argmax_a [ theta_a^T x_t + alpha * sqrt(x_t^T A_a^-1 x_t) ] using confidence parameter alpha.")
          ],
-         Inches(0.8), Inches(4.35), Inches(5.7), Inches(2.6)),
+         Inches(0.8), Inches(1.7), Inches(5.7), Inches(2.55)),
 
-        ("4. Hybrid Retriever & Multi-Objective Reward",
-         ACCENT_GREEN,
-         [
-             ("Dual-Stage Retrieval:", "Planned combination of dense embeddings + BM25 Okapi via Reciprocal Rank Fusion."),
-             ("Grounded Citation Output:", "Generates concise responses strictly grounded with exact policy citations."),
-             ("Multi-Objective Reward:", "Balances Answer Relevance & Groundedness against Token Cost & Latency penalties."),
-             ("Closed-Loop Learning:", "Updates LinUCB ridge regression matrices online after each query episode.")
-         ],
-         Inches(6.8), Inches(4.35), Inches(5.7), Inches(2.6))
-    ]
-
-    for title, col, points, left, top, w, h in arch_modules:
-        add_card(s3, left, top, w, h, border_color=col)
-        tb = s3.shapes.add_textbox(left + Inches(0.2), top + Inches(0.12), w - Inches(0.4), h - Inches(0.24))
-        tf = tb.text_frame
-        tf.word_wrap = True
-
-        p_t = tf.paragraphs[0]
-        p_t.text = title
-        p_t.font.size = Pt(12.5)
-        p_t.font.bold = True
-        p_t.font.color.rgb = col
-
-        for p_label, p_text in points:
-            p_l = tf.add_paragraph()
-            p_l.space_before = Pt(3)
-            r1 = p_l.add_run()
-            r1.text = f"• {p_label} "
-            r1.font.bold = True
-            r1.font.size = Pt(8.8)
-            r1.font.color.rgb = TEXT_WHITE
-            r2 = p_l.add_run()
-            r2.text = p_text
-            r2.font.size = Pt(8.8)
-            r2.font.color.rgb = TEXT_LIGHT
-
-    # =========================================================================
-    # SLIDE 4: WORK COMPLETED SO FAR (~25% MILESTONE)
-    # =========================================================================
-    s4 = add_base_slide("Work Completed So Far (25% Milestone Deliverables)", "Completed Stage 1 Work")
-
-    done_25 = [
-        ("1. Literature Survey & Research Gap Analysis",
+        ("2. Context State Space (Query Feature Vector x_t)",
          ACCENT_CYAN,
          [
-             ("Reviewed Core Paradigms:", "Analyzed Standard RAG (Lewis et al.), Self-RAG (Asai et al.), and Adaptive-RAG (Jeong et al.)."),
-             ("Identified Key Gaps:", "Existing systems rely on static heuristics or costly LLM fine-tuning, lacking online RL adaptation."),
-             ("Security Deficit:", "None of the reviewed adaptive RAG baselines enforce pre-retrieval corporate RBAC boundaries."),
-             ("Architecture Finalized:", "Completed theoretical formulation of state features, bandit arms, and reward terms.")
+             ("State Analyzer (d = 6 Dimensions):", "src/rl_controller/state_analyzer.py maps every query to x_t in R^6 in < 1 ms:"),
+             ("Feature [1] Bias Term:", "Constant 1.0 baseline intercept for linear arm weights."),
+             ("Feature [2] Query Intent Score:", "Factual (0.2), Policy Verification (0.4), Procedural (0.7), Comparative (1.0)."),
+             ("Feature [3-5] Complexity & Length:", "Numeric complexity (0.2/0.6/1.0), length bin score, & normalized word count."),
+             ("Feature [6] Department Signal:", "Binary indicator (1.0 if department keyword detected, else 0.0).")
          ],
-         Inches(0.8), Inches(1.7), Inches(5.7), Inches(2.5)),
+         Inches(6.8), Inches(1.7), Inches(5.733), Inches(2.55)),
 
-        ("2. Multi-Format Enterprise Corpus Construction",
+        ("3. Discrete Action Space (36 Retrieval Configurations)",
          ACCENT_BLUE,
          [
-             ("5 Corporate Departments:", "Authored realistic policy documents for HR, Finance, IT, Operations, and Legal."),
-             ("14 Master Documents / 52 Clauses:", "Structured 52 granular clauses covering leave, expenses ($50K), P1 SLAs, BCP, and GDPR."),
-             ("7 Enterprise Formats:", "Exported all policies into .docx, .pdf, .txt (42 files) plus .csv, .parquet, .json, .jsonl."),
-             ("Automated Dataset Builder:", "Built reproducible corpus generator script in scripts/build_datasets.py.")
+             ("Combinatorial Parameter Space:", "src/rl_controller/action_space.py defines 3 x 3 x 2 x 2 = 36 candidate arms:"),
+             ("Top-K Context Budget:", "k in {3, 5, 8} chunks (saves tokens on simple queries, expands recall on complex ones)."),
+             ("Similarity Threshold (tau):", "tau in {0.35, 0.50, 0.65} to prune noisy low-relevance passages proactively."),
+             ("Search Mode & Reranker:", "Mode in {Dense Vector, Dual-Stage Hybrid RRF} and Cross-Encoder Rerank in {False, True}.")
          ],
-         Inches(6.8), Inches(1.7), Inches(5.7), Inches(2.5)),
+         Inches(0.8), Inches(4.4), Inches(5.7), Inches(2.45)),
 
-        ("3. Unified Multi-Format Ingestion Parser",
+        ("4. Multi-Objective Reward & RBAC Guardrail",
          ACCENT_GREEN,
          [
-             ("Unified Parser Module:", "Implemented multi-format ingestion pipeline in src/ingestion/parser.py."),
-             ("Cross-Format Extraction:", "Parses text, tables, and JSON/Parquet schemas into unified internal clause records."),
-             ("Metadata Normalization:", "Preserves Document ID, Department, Section Title, Clearance Level, and Effective Date."),
-             ("Data Integrity Verified:", "Validated complete ingestion readability across all 52 clauses and 7 file types.")
+             ("Reward Formulation (R in [-1, +1]):", "src/rl_controller/reward_engine.py balances quality vs operational cost:"),
+             ("Quality Gain Terms:", "+0.35 * RetrievalRelevance + 0.35 * Faithfulness + 0.15 * AnswerRelevance."),
+             ("Cost Penalty Terms:", "-0.08 * NormalizedLatency (target 1200ms) - 0.07 * NormalizedTokens (target 2000)."),
+             ("Hard Pre-Retrieval RBAC:", "7-role permission filter runs BEFORE vector/BM25 scoring, ensuring 0% security leaks.")
          ],
-         Inches(0.8), Inches(4.35), Inches(5.7), Inches(2.5)),
-
-        ("4. RBAC Role Schema & QA Benchmark Formulation",
-         ACCENT_AMBER,
-         [
-             ("RBAC Role Hierarchy:", "Defined 7 corporate personas (Employee, HR, IT, Finance, Ops, Legal, Exec) in src/rbac/access_control.py."),
-             ("Document Access Matrix:", "Mapped explicit allowed_roles across all 14 corporate documents (e.g., restricted IT/Finance/Legal docs)."),
-             ("50-Query Test Suite:", "Designed 50 corporate QA benchmark pairs in data/datasets/qa_benchmark_dataset.json & .csv."),
-             ("Query Diversity:", "Covered factual, numerical, comparative, and unauthorized access probe test scenarios.")
-         ],
-         Inches(6.8), Inches(4.35), Inches(5.7), Inches(2.5))
+         Inches(6.8), Inches(4.4), Inches(5.733), Inches(2.45))
     ]
 
-    for title, col, points, left, top, w, h in done_25:
+    for title, col, points, left, top, w, h in rl_cards:
         add_card(s4, left, top, w, h, border_color=col)
-        tb = s4.shapes.add_textbox(left + Inches(0.2), top + Inches(0.14), w - Inches(0.4), h - Inches(0.28))
+        tb = s4.shapes.add_textbox(left + Inches(0.2), top + Inches(0.12), w - Inches(0.4), h - Inches(0.24))
         tf = tb.text_frame
         tf.word_wrap = True
 
         p0 = tf.paragraphs[0]
         p0.text = title
-        p0.font.size = Pt(12.5)
+        p0.font.size = Pt(12)
         p0.font.bold = True
         p0.font.color.rgb = col
 
         for p_label, p_text in points:
             p_pt = tf.add_paragraph()
-            p_pt.space_before = Pt(4)
+            p_pt.space_before = Pt(3)
             r1 = p_pt.add_run()
             r1.text = f"• {p_label} "
             r1.font.bold = True
-            r1.font.size = Pt(9.0)
+            r1.font.size = Pt(8.8)
             r1.font.color.rgb = TEXT_WHITE
             r2 = p_pt.add_run()
             r2.text = p_text
-            r2.font.size = Pt(9.0)
+            r2.font.size = Pt(8.8)
             r2.font.color.rgb = TEXT_LIGHT
 
     # =========================================================================
-    # SLIDE 5: COMPLETED ENTERPRISE CORPUS & DATASET SUMMARY TABLE
+    # SLIDE 5: WORK COMPLETED (~25% MILESTONE) & CSV CORPUS SUMMARY TABLE
     # =========================================================================
-    s5 = add_base_slide("Completed Enterprise Corpus & Ingestion Summary", "25% Dataset Deliverable")
+    s5 = add_base_slide("Work Completed (25%): CSV Dataset & Ingestion Foundation", "Completed Stage 1 Deliverables")
 
     # Outer Container Card
-    add_card(s5, Inches(0.8), Inches(1.68), Inches(11.733), Inches(3.55), border_color=ACCENT_BLUE)
+    add_card(s5, Inches(0.8), Inches(1.68), Inches(11.733), Inches(3.45), border_color=ACCENT_BLUE)
 
-    # High-Contrast Table (Explicit Dark Fills)
     rows = 6
     cols = 5
-    tbl_shape = s5.shapes.add_table(rows, cols, Inches(0.95), Inches(1.82), Inches(11.433), Inches(3.25))
+    tbl_shape = s5.shapes.add_table(rows, cols, Inches(0.95), Inches(1.82), Inches(11.433), Inches(3.15))
     table = tbl_shape.table
 
-    table.columns[0].width = Inches(1.5)
+    table.columns[0].width = Inches(1.4)
     table.columns[1].width = Inches(3.433)
-    table.columns[2].width = Inches(1.3)
-    table.columns[3].width = Inches(2.5)
-    table.columns[4].width = Inches(2.7)
+    table.columns[2].width = Inches(1.2)
+    table.columns[3].width = Inches(2.8)
+    table.columns[4].width = Inches(2.6)
 
     headers = [
         "Department",
         "Master Corporate Policies (14 Docs)",
-        "Clauses\n(52 Total)",
-        "Ingested File Formats",
+        "CSV Rows\n(52 Clauses)",
+        "Departmental CSV Dataset File",
         "RBAC Access Tier"
     ]
 
     for c, h in enumerate(headers):
         cell = table.cell(0, c)
         cell.fill.solid()
-        cell.fill.fore_color.rgb = RGBColor(30, 58, 138) # Deep Royal Navy
+        cell.fill.fore_color.rgb = RGBColor(30, 58, 138)
         cell.margin_left = Inches(0.1)
         cell.margin_right = Inches(0.1)
         cell.margin_top = Inches(0.06)
@@ -491,11 +487,11 @@ def create_25percent_deck(output_pptx_path: str):
             p.font.color.rgb = TEXT_WHITE
 
     corpus_rows = [
-        ("HR", "HR-DOC-001 to 003 (Leave, Code of Conduct, Hybrid Work)", "14 clauses", "DOCX, PDF, TXT + JSON/CSV/Parquet", "Internal (All 7 Corporate Roles)"),
-        ("Finance", "FIN-DOC-001 to 003 (Expenses, Procurement, CapEx)", "12 clauses", "DOCX, PDF, TXT + JSON/CSV/Parquet", "Mixed (General + Finance/Exec Only)"),
-        ("IT", "IT-DOC-001 to 003 (Incident SLA, Access Cyber, Cloud Keys)", "11 clauses", "DOCX, PDF, TXT + JSON/CSV/Parquet", "Mixed (General + IT/Ops/Exec Only)"),
-        ("Operations", "OPS-DOC-001 to 003 (BCP/DRP, Escalation SLA, Supply QA)", "9 clauses", "DOCX, PDF, TXT + JSON/CSV/Parquet", "Restricted (Ops, IT, Finance, Exec)"),
-        ("Legal", "LEGAL-DOC-001 to 002 (MSA Contracts, GDPR/CCPA Manual)", "6 clauses", "DOCX, PDF, TXT + JSON/CSV/Parquet", "Strict (Legal Counsel & Exec Only)")
+        ("HR", "HR-DOC-001 to 003 (Leave, Conduct, Hybrid Work)", "14 rows", "hr_policies_dataset.csv", "Internal (All 7 Roles)"),
+        ("Finance", "FIN-DOC-001 to 003 (Travel, Procurement, CapEx)", "12 rows", "finance_policies_dataset.csv", "Mixed (General + Finance/Exec)"),
+        ("IT", "IT-DOC-001 to 003 (Incident SLA, Cyber, Cloud Keys)", "11 rows", "it_policies_dataset.csv", "Mixed (General + IT/Ops/Exec)"),
+        ("Operations", "OPS-DOC-001 to 003 (BCP/DRP, Support SLA, Supply)", "9 rows", "operations_policies_dataset.csv", "Restricted (Ops, IT, Finance, Exec)"),
+        ("Legal", "LEGAL-DOC-001 to 002 (MSA Contracts, GDPR/CCPA)", "6 rows", "legal_policies_dataset.csv", "Strict (Legal Counsel & Exec)")
     ]
 
     for r, row in enumerate(corpus_rows, start=1):
@@ -525,14 +521,14 @@ def create_25percent_deck(output_pptx_path: str):
                     p.font.size = Pt(9.2)
                     p.font.color.rgb = TEXT_LIGHT
 
-    # Bottom Summary Card
-    add_card(s5, Inches(0.8), Inches(5.4), Inches(11.733), Inches(1.45), border_color=ACCENT_GREEN)
-    tb_t = s5.shapes.add_textbox(Inches(1.0), Inches(5.48), Inches(11.333), Inches(1.3))
+    # Bottom Summary Card for 25% work
+    add_card(s5, Inches(0.8), Inches(5.32), Inches(11.733), Inches(1.55), border_color=ACCENT_GREEN)
+    tb_t = s5.shapes.add_textbox(Inches(1.0), Inches(5.4), Inches(11.333), Inches(1.4))
     tf_t = tb_t.text_frame
     tf_t.word_wrap = True
 
     p0 = tf_t.paragraphs[0]
-    p0.text = "Stage 1 (25% Milestone) Data & Ingestion Readiness Summary:"
+    p0.text = "Summary of Completed Stage 1 Work (25% Milestone):"
     p0.font.size = Pt(11.5)
     p0.font.bold = True
     p0.font.color.rgb = ACCENT_GREEN
@@ -540,11 +536,11 @@ def create_25percent_deck(output_pptx_path: str):
     p1 = tf_t.add_paragraph()
     p1.space_before = Pt(3)
     p1.text = (
-        "• Repository Data Assets Ready: 42 raw departmental documents (14 policies x DOCX/PDF/TXT) + consolidated CSV, Parquet, JSON, and JSONL corpora.\n"
-        "• Benchmark Foundation Complete: 50 labeled QA evaluation pairs across all 5 departments prepared for retrieval testing.\n"
-        "• Verified Ingestion Output: src/ingestion/parser.py parses and normalizes all 52 policy clauses with RBAC tags for Stage 2 indexing."
+        "1. Literature Gap & Architecture Design: Completed comparison of Standard RAG, Self-RAG, and Adaptive-RAG; formulated LinUCB bandit RL design.\n"
+        "2. Strictly CSV Enterprise Datasets Built: Compiled enterprise_kb_dataset.csv (52 clauses), 5 department CSVs, and qa_benchmark_dataset.csv (50 QA pairs).\n"
+        "3. Unified CSV Parser & RBAC Schema Ready: Implemented src/ingestion/parser.py for CSV ingestion and mapped 7-role RBAC rules in src/rbac/access_control.py."
     )
-    p1.font.size = Pt(9.2)
+    p1.font.size = Pt(9.1)
     p1.font.color.rgb = TEXT_LIGHT
 
     # =========================================================================
@@ -558,35 +554,35 @@ def create_25percent_deck(output_pptx_path: str):
 
     phases = [
         ("Stage 2 (25% → 50%)",
-         "Baseline Retrieval & RBAC Engine",
+         "Chunking & Hybrid Retrieval Baseline",
          ACCENT_BLUE,
          [
-             ("Section-Preserving Chunker:", "Complete hierarchical chunking in src/ingestion/chunker.py to protect financial tables and SLA numbers."),
-             ("Dense + BM25 Hybrid Index:", "Build 384-d semantic index (all-MiniLM-L6-v2) alongside BM25 Okapi lexical search."),
-             ("Reciprocal Rank Fusion:", "Implement RRF candidate scoring and integrate pre-retrieval RBAC permission masks."),
-             ("Baseline Benchmarking:", "Verify Dense vs BM25 vs Hybrid recall and confirm 0% security leakage on the 50 QA queries.")
+             ("Section-Preserving Chunker:", "Finalize clause-boundary chunking in src/ingestion/chunker.py to protect financial limits and SLA numbers."),
+             ("Dense + BM25 Hybrid Index:", "Index CSV clauses into 384-d semantic vectors (all-MiniLM-L6-v2) alongside BM25 Okapi lexical search."),
+             ("Pre-Retrieval RBAC Testing:", "Enforce 7-role permission masking before index retrieval and verify 0% unauthorized leakage."),
+             ("Baseline Evaluation:", "Benchmark Dense vs BM25 vs Hybrid RRF recall on the 50 CSV test queries.")
          ],
          Inches(0.8)),
 
         ("Stage 3 (50% → 75%)",
-         "RL Bandit & Reward Calibration",
+         "LinUCB Policy Training & Tuning",
          ACCENT_AMBER,
          [
-             ("Query State Analyzer:", "Implement real-time intent classification, length binning, and lexical complexity scoring."),
-             ("LinUCB Bandit Controller:", "Integrate Contextual Bandit policy in src/rl_controller/ to select dynamic Top-K, cutoff, and mode."),
-             ("Multi-Objective Reward:", "Calibrate reward weights balancing answer relevancy vs token usage and latency penalties."),
-             ("Policy Training Runs:", "Run online training simulations tracking cumulative regret and parameter convergence.")
+             ("Online Bandit Integration:", "Connect LinUCBAgent (36 arms, alpha exploration) to live QueryStateAnalyzer context vectors."),
+             ("Policy Convergence Runs:", "Train bandit iteratively over multi-epoch query simulations to verify regret minimization."),
+             ("Reward Calibration:", "Fine-tune weights between retrieval accuracy, faithfulness, latency, and token savings."),
+             ("Dynamic Adaptation Check:", "Confirm bandit chooses k=3 for simple queries and k=8 Hybrid+Rerank for complex comparisons.")
          ],
          Inches(4.8)),
 
         ("Stage 4 (75% → 100%)",
-         "Corporate UI, SOTA Eval & Thesis",
+         "Streamlit UI, SOTA Eval & Thesis",
          ACCENT_GREEN,
          [
-             ("Interactive Corporate UI:", "Build Streamlit web portal supporting live switching across all 7 employee RBAC personas."),
-             ("Side-by-Side Comparison:", "Visualize Static Top-5 RAG vs Adaptive RL-RAG token savings and live policy citations."),
-             ("Final SOTA Benchmarking:", "Compare final framework against Self-RAG and Adaptive-RAG on accuracy, latency, and cost."),
-             ("Thesis & Release:", "Finalize academic report, experimental plots, and clean GitHub release.")
+             ("Interactive Corporate Portal:", "Deploy Streamlit dashboard supporting live persona switching across all 7 RBAC employee roles."),
+             ("Side-by-Side RL Comparison:", "Display live comparison of Fixed Top-5 RAG vs Heuristic vs Adaptive LinUCB RL-RAG."),
+             ("Final Benchmark Report:", "Compile Recall@5, MRR, Faithfulness, Token Savings, and Latency metrics across baselines."),
+             ("Thesis & Release:", "Complete final academic thesis report, architecture plots, and clean GitHub release.")
          ],
          Inches(8.8))
     ]

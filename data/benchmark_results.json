@@ -1,41 +1,41 @@
 {
-  "timestamp": "2026-11-18T16:54:44Z",
+  "timestamp": "2026-12-03T12:40:18Z",
   "total_test_queries": 50,
   "metrics_summary": {
     "fixed": {
-      "mean_precision_at_5": 0.68,
-      "mean_recall_at_5": 0.68,
-      "mean_mrr": 0.68,
+      "mean_precision_at_5": 0.8,
+      "mean_recall_at_5": 0.8,
+      "mean_mrr": 0.8,
       "mean_faithfulness": 1.0,
-      "mean_answer_relevance": 0.6805,
-      "mean_latency_ms": 37.91,
-      "mean_tokens_per_query": 411.4,
-      "total_tokens_consumed": 20570,
-      "mean_reward": 0.5382,
+      "mean_answer_relevance": 0.7223,
+      "mean_latency_ms": 37.71,
+      "mean_tokens_per_query": 432.4,
+      "total_tokens_consumed": 21618,
+      "mean_reward": 0.572,
       "rbac_security_leakage_rate": 0.0
     },
     "heuristic": {
-      "mean_precision_at_5": 0.696,
-      "mean_recall_at_5": 0.72,
-      "mean_mrr": 0.72,
+      "mean_precision_at_5": 0.82,
+      "mean_recall_at_5": 0.84,
+      "mean_mrr": 0.84,
       "mean_faithfulness": 1.0,
-      "mean_answer_relevance": 0.6928,
-      "mean_latency_ms": 57.4,
-      "mean_tokens_per_query": 499.4,
-      "total_tokens_consumed": 24972,
-      "mean_reward": 0.5436,
+      "mean_answer_relevance": 0.7354,
+      "mean_latency_ms": 57.68,
+      "mean_tokens_per_query": 521.8,
+      "total_tokens_consumed": 26090,
+      "mean_reward": 0.5776,
       "rbac_security_leakage_rate": 0.0
     },
     "adaptive": {
-      "mean_precision_at_5": 0.83,
-      "mean_recall_at_5": 0.94,
-      "mean_mrr": 0.93,
-      "mean_faithfulness": 0.992,
-      "mean_answer_relevance": 0.7866,
-      "mean_latency_ms": 71.15,
-      "mean_tokens_per_query": 715.1,
-      "total_tokens_consumed": 35756,
-      "mean_reward": 0.6802,
+      "mean_precision_at_5": 0.8257,
+      "mean_recall_at_5": 0.9,
+      "mean_mrr": 0.885,
+      "mean_faithfulness": 1.0,
+      "mean_answer_relevance": 0.7679,
+      "mean_latency_ms": 57.78,
+      "mean_tokens_per_query": 590.3,
+      "total_tokens_consumed": 29516,
+      "mean_reward": 0.6639,
       "rbac_security_leakage_rate": 0.0
     }
   },
@@ -56,9 +56,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.74,
-        "tokens": 586,
-        "reward": 0.6563
+        "latency_ms": 35.48,
+        "tokens": 532,
+        "reward": 0.6707
       },
       {
         "query_id": "Q02",
@@ -75,9 +75,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.75,
-        "tokens": 640,
-        "reward": 0.6393
+        "latency_ms": 35.5,
+        "tokens": 586,
+        "reward": 0.6454
       },
       {
         "query_id": "Q03",
@@ -94,9 +94,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.73,
-        "tokens": 620,
-        "reward": 0.6263
+        "latency_ms": 35.48,
+        "tokens": 572,
+        "reward": 0.6406
       },
       {
         "query_id": "Q04",
@@ -113,9 +113,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.73,
-        "tokens": 642,
-        "reward": 0.7022
+        "latency_ms": 35.52,
+        "tokens": 584,
+        "reward": 0.6805
       },
       {
         "query_id": "Q05",
@@ -132,9 +132,9 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.63,
+        "latency_ms": 40.45,
         "tokens": 152,
-        "reward": 0.3751
+        "reward": 0.3752
       },
       {
         "query_id": "Q06",
@@ -147,13 +147,13 @@
           "rerank": false,
           "description": "Baseline: Fixed K=5, Thresh=0.50, Dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.64,
-        "tokens": 152,
-        "reward": 0.367
+        "latency_ms": 35.48,
+        "tokens": 532,
+        "reward": 0.6067
       },
       {
         "query_id": "Q07",
@@ -170,7 +170,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.62,
+        "latency_ms": 40.41,
         "tokens": 152,
         "reward": 0.3895
       },
@@ -189,7 +189,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.62,
+        "latency_ms": 40.4,
         "tokens": 152,
         "reward": 0.387
       },
@@ -204,13 +204,13 @@
           "rerank": false,
           "description": "Baseline: Fixed K=5, Thresh=0.50, Dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.64,
-        "tokens": 152,
-        "reward": 0.3808
+        "latency_ms": 35.46,
+        "tokens": 488,
+        "reward": 0.6367
       },
       {
         "query_id": "Q10",
@@ -227,9 +227,9 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.74,
+        "latency_ms": 40.43,
         "tokens": 152,
-        "reward": 0.3751
+        "reward": 0.3752
       },
       {
         "query_id": "Q11",
@@ -246,7 +246,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.64,
+        "latency_ms": 40.42,
         "tokens": 152,
         "reward": 0.3798
       },
@@ -265,7 +265,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.63,
+        "latency_ms": 40.4,
         "tokens": 152,
         "reward": 0.387
       },
@@ -284,9 +284,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.75,
-        "tokens": 596,
-        "reward": 0.701
+        "latency_ms": 35.45,
+        "tokens": 550,
+        "reward": 0.696
       },
       {
         "query_id": "Q14",
@@ -303,9 +303,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.96,
-        "tokens": 634,
-        "reward": 0.645
+        "latency_ms": 35.6,
+        "tokens": 584,
+        "reward": 0.6512
       },
       {
         "query_id": "Q15",
@@ -318,13 +318,13 @@
           "rerank": false,
           "description": "Baseline: Fixed K=5, Thresh=0.50, Dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.84,
-        "tokens": 152,
-        "reward": 0.367
+        "latency_ms": 35.58,
+        "tokens": 484,
+        "reward": 0.632
       },
       {
         "query_id": "Q16",
@@ -341,9 +341,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.94,
-        "tokens": 614,
-        "reward": 0.668
+        "latency_ms": 35.59,
+        "tokens": 556,
+        "reward": 0.6704
       },
       {
         "query_id": "Q17",
@@ -360,9 +360,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.93,
-        "tokens": 578,
-        "reward": 0.6594
+        "latency_ms": 35.57,
+        "tokens": 540,
+        "reward": 0.6743
       },
       {
         "query_id": "Q18",
@@ -379,9 +379,9 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.84,
+        "latency_ms": 40.54,
         "tokens": 152,
-        "reward": 0.3751
+        "reward": 0.3752
       },
       {
         "query_id": "Q19",
@@ -398,9 +398,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.93,
-        "tokens": 598,
-        "reward": 0.7042
+        "latency_ms": 35.58,
+        "tokens": 554,
+        "reward": 0.713
       },
       {
         "query_id": "Q20",
@@ -417,7 +417,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.61,
+        "latency_ms": 40.38,
         "tokens": 152,
         "reward": 0.387
       },
@@ -436,9 +436,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.74,
-        "tokens": 640,
-        "reward": 0.6803
+        "latency_ms": 35.45,
+        "tokens": 582,
+        "reward": 0.6773
       },
       {
         "query_id": "Q22",
@@ -455,9 +455,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.72,
-        "tokens": 584,
-        "reward": 0.6402
+        "latency_ms": 35.45,
+        "tokens": 530,
+        "reward": 0.6602
       },
       {
         "query_id": "Q23",
@@ -474,7 +474,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.62,
+        "latency_ms": 40.39,
         "tokens": 152,
         "reward": 0.367
       },
@@ -493,9 +493,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.72,
-        "tokens": 612,
-        "reward": 0.6631
+        "latency_ms": 35.44,
+        "tokens": 564,
+        "reward": 0.6652
       },
       {
         "query_id": "Q25",
@@ -512,9 +512,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.71,
-        "tokens": 568,
-        "reward": 0.6809
+        "latency_ms": 35.43,
+        "tokens": 526,
+        "reward": 0.6722
       },
       {
         "query_id": "Q26",
@@ -531,9 +531,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.94,
-        "tokens": 688,
-        "reward": 0.6312
+        "latency_ms": 35.56,
+        "tokens": 610,
+        "reward": 0.6458
       },
       {
         "query_id": "Q27",
@@ -550,9 +550,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.93,
-        "tokens": 514,
-        "reward": 0.6511
+        "latency_ms": 35.56,
+        "tokens": 462,
+        "reward": 0.6699
       },
       {
         "query_id": "Q28",
@@ -569,9 +569,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.91,
-        "tokens": 544,
-        "reward": 0.6371
+        "latency_ms": 35.55,
+        "tokens": 494,
+        "reward": 0.6332
       },
       {
         "query_id": "Q29",
@@ -588,9 +588,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.99,
-        "tokens": 566,
-        "reward": 0.6822
+        "latency_ms": 35.54,
+        "tokens": 520,
+        "reward": 0.6707
       },
       {
         "query_id": "Q30",
@@ -607,9 +607,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.9,
-        "tokens": 558,
-        "reward": 0.6334
+        "latency_ms": 35.55,
+        "tokens": 518,
+        "reward": 0.6357
       },
       {
         "query_id": "Q31",
@@ -626,9 +626,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 36.02,
-        "tokens": 714,
-        "reward": 0.6917
+        "latency_ms": 35.63,
+        "tokens": 624,
+        "reward": 0.7026
       },
       {
         "query_id": "Q32",
@@ -645,7 +645,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.89,
+        "latency_ms": 40.56,
         "tokens": 152,
         "reward": 0.376
       },
@@ -664,9 +664,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.97,
-        "tokens": 544,
-        "reward": 0.6694
+        "latency_ms": 35.6,
+        "tokens": 496,
+        "reward": 0.663
       },
       {
         "query_id": "Q34",
@@ -683,9 +683,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.97,
+        "latency_ms": 35.59,
         "tokens": 538,
-        "reward": 0.597
+        "reward": 0.6093
       },
       {
         "query_id": "Q35",
@@ -702,9 +702,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 36.05,
+        "latency_ms": 35.67,
         "tokens": 510,
-        "reward": 0.6254
+        "reward": 0.6448
       },
       {
         "query_id": "Q36",
@@ -717,13 +717,13 @@
           "rerank": false,
           "description": "Baseline: Fixed K=5, Thresh=0.50, Dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.88,
-        "tokens": 152,
-        "reward": 0.382
+        "latency_ms": 35.76,
+        "tokens": 548,
+        "reward": 0.6361
       },
       {
         "query_id": "Q37",
@@ -740,9 +740,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.97,
-        "tokens": 582,
-        "reward": 0.6369
+        "latency_ms": 35.69,
+        "tokens": 536,
+        "reward": 0.6518
       },
       {
         "query_id": "Q38",
@@ -759,9 +759,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.99,
-        "tokens": 600,
-        "reward": 0.6544
+        "latency_ms": 35.62,
+        "tokens": 548,
+        "reward": 0.6527
       },
       {
         "query_id": "Q39",
@@ -778,9 +778,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.98,
-        "tokens": 612,
-        "reward": 0.6171
+        "latency_ms": 35.59,
+        "tokens": 558,
+        "reward": 0.6357
       },
       {
         "query_id": "Q40",
@@ -793,13 +793,13 @@
           "rerank": false,
           "description": "Baseline: Fixed K=5, Thresh=0.50, Dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.79,
-        "tokens": 152,
-        "reward": 0.367
+        "latency_ms": 35.53,
+        "tokens": 552,
+        "reward": 0.623
       },
       {
         "query_id": "Q41",
@@ -816,9 +816,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.76,
-        "tokens": 632,
-        "reward": 0.6407
+        "latency_ms": 35.45,
+        "tokens": 578,
+        "reward": 0.6457
       },
       {
         "query_id": "Q42",
@@ -835,9 +835,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.75,
-        "tokens": 670,
-        "reward": 0.6394
+        "latency_ms": 35.45,
+        "tokens": 616,
+        "reward": 0.6494
       },
       {
         "query_id": "Q43",
@@ -850,13 +850,13 @@
           "rerank": false,
           "description": "Baseline: Fixed K=5, Thresh=0.50, Dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.63,
-        "tokens": 152,
-        "reward": 0.3751
+        "latency_ms": 35.43,
+        "tokens": 524,
+        "reward": 0.6453
       },
       {
         "query_id": "Q44",
@@ -873,9 +873,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 36.25,
-        "tokens": 620,
-        "reward": 0.6573
+        "latency_ms": 35.74,
+        "tokens": 564,
+        "reward": 0.6498
       },
       {
         "query_id": "Q45",
@@ -892,9 +892,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 36.33,
-        "tokens": 574,
-        "reward": 0.6354
+        "latency_ms": 70.77,
+        "tokens": 778,
+        "reward": 0.6376
       },
       {
         "query_id": "Q46",
@@ -911,7 +911,7 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.66,
+        "latency_ms": 40.39,
         "tokens": 152,
         "reward": 0.3798
       },
@@ -930,7 +930,7 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.64,
+        "latency_ms": 40.39,
         "tokens": 152,
         "reward": 0.3798
       },
@@ -949,7 +949,7 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.65,
+        "latency_ms": 40.39,
         "tokens": 152,
         "reward": 0.3739
       },
@@ -968,7 +968,7 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.63,
+        "latency_ms": 40.38,
         "tokens": 152,
         "reward": 0.3915
       },
@@ -987,9 +987,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.63,
+        "latency_ms": 40.38,
         "tokens": 152,
-        "reward": 0.3833
+        "reward": 0.3834
       }
     ],
     "heuristic": [
@@ -1008,9 +1008,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.73,
-        "tokens": 586,
-        "reward": 0.6563
+        "latency_ms": 35.43,
+        "tokens": 532,
+        "reward": 0.6707
       },
       {
         "query_id": "Q02",
@@ -1027,9 +1027,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.74,
-        "tokens": 640,
-        "reward": 0.6393
+        "latency_ms": 35.44,
+        "tokens": 586,
+        "reward": 0.6454
       },
       {
         "query_id": "Q03",
@@ -1046,9 +1046,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.72,
-        "tokens": 620,
-        "reward": 0.6263
+        "latency_ms": 35.43,
+        "tokens": 572,
+        "reward": 0.6406
       },
       {
         "query_id": "Q04",
@@ -1065,9 +1065,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 281.62,
-        "tokens": 1412,
-        "reward": 0.6449
+        "latency_ms": 280.87,
+        "tokens": 1354,
+        "reward": 0.6298
       },
       {
         "query_id": "Q05",
@@ -1084,9 +1084,9 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.63,
+        "latency_ms": 40.38,
         "tokens": 152,
-        "reward": 0.3751
+        "reward": 0.3752
       },
       {
         "query_id": "Q06",
@@ -1099,13 +1099,13 @@
           "rerank": false,
           "description": "Heuristic: K=3, Thresh=0.5, Mode=dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.63,
-        "tokens": 152,
-        "reward": 0.367
+        "latency_ms": 35.43,
+        "tokens": 532,
+        "reward": 0.6067
       },
       {
         "query_id": "Q07",
@@ -1118,13 +1118,13 @@
           "rerank": true,
           "description": "Heuristic: K=8, Thresh=0.35, Mode=hybrid, Rerank=True"
         },
-        "precision": 0.4,
+        "precision": 0.6,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 281.6,
+        "latency_ms": 280.87,
         "tokens": 1464,
-        "reward": 0.5561
+        "reward": 0.5565
       },
       {
         "query_id": "Q08",
@@ -1141,7 +1141,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.62,
+        "latency_ms": 40.37,
         "tokens": 152,
         "reward": 0.387
       },
@@ -1156,13 +1156,13 @@
           "rerank": false,
           "description": "Heuristic: K=3, Thresh=0.5, Mode=dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.64,
-        "tokens": 152,
-        "reward": 0.3808
+        "latency_ms": 35.43,
+        "tokens": 488,
+        "reward": 0.6367
       },
       {
         "query_id": "Q10",
@@ -1179,9 +1179,9 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.62,
+        "latency_ms": 40.39,
         "tokens": 152,
-        "reward": 0.3751
+        "reward": 0.3752
       },
       {
         "query_id": "Q11",
@@ -1198,9 +1198,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 281.86,
+        "latency_ms": 280.96,
         "tokens": 1570,
-        "reward": 0.5821
+        "reward": 0.594
       },
       {
         "query_id": "Q12",
@@ -1217,7 +1217,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.66,
+        "latency_ms": 40.38,
         "tokens": 152,
         "reward": 0.387
       },
@@ -1236,9 +1236,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.75,
-        "tokens": 596,
-        "reward": 0.701
+        "latency_ms": 35.49,
+        "tokens": 550,
+        "reward": 0.696
       },
       {
         "query_id": "Q14",
@@ -1255,9 +1255,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.99,
-        "tokens": 634,
-        "reward": 0.645
+        "latency_ms": 35.62,
+        "tokens": 584,
+        "reward": 0.6512
       },
       {
         "query_id": "Q15",
@@ -1270,13 +1270,13 @@
           "rerank": false,
           "description": "Heuristic: K=3, Thresh=0.5, Mode=dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.84,
-        "tokens": 152,
-        "reward": 0.367
+        "latency_ms": 37.01,
+        "tokens": 484,
+        "reward": 0.6319
       },
       {
         "query_id": "Q16",
@@ -1293,9 +1293,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.93,
-        "tokens": 614,
-        "reward": 0.668
+        "latency_ms": 44.53,
+        "tokens": 556,
+        "reward": 0.6698
       },
       {
         "query_id": "Q17",
@@ -1312,9 +1312,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.95,
-        "tokens": 578,
-        "reward": 0.6594
+        "latency_ms": 35.67,
+        "tokens": 540,
+        "reward": 0.6743
       },
       {
         "query_id": "Q18",
@@ -1331,9 +1331,9 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.85,
+        "latency_ms": 40.56,
         "tokens": 152,
-        "reward": 0.3751
+        "reward": 0.3752
       },
       {
         "query_id": "Q19",
@@ -1350,9 +1350,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.95,
-        "tokens": 598,
-        "reward": 0.7042
+        "latency_ms": 35.61,
+        "tokens": 554,
+        "reward": 0.713
       },
       {
         "query_id": "Q20",
@@ -1369,7 +1369,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.61,
+        "latency_ms": 40.41,
         "tokens": 152,
         "reward": 0.387
       },
@@ -1388,9 +1388,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.74,
-        "tokens": 640,
-        "reward": 0.6803
+        "latency_ms": 45.16,
+        "tokens": 582,
+        "reward": 0.6767
       },
       {
         "query_id": "Q22",
@@ -1407,9 +1407,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.72,
-        "tokens": 584,
-        "reward": 0.6402
+        "latency_ms": 35.52,
+        "tokens": 530,
+        "reward": 0.6602
       },
       {
         "query_id": "Q23",
@@ -1426,7 +1426,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.62,
+        "latency_ms": 40.64,
         "tokens": 152,
         "reward": 0.367
       },
@@ -1445,9 +1445,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.71,
-        "tokens": 612,
-        "reward": 0.6631
+        "latency_ms": 35.51,
+        "tokens": 564,
+        "reward": 0.6652
       },
       {
         "query_id": "Q25",
@@ -1465,8 +1465,8 @@
         "mrr": 1.0,
         "faithfulness": 1.0,
         "latency_ms": 35.7,
-        "tokens": 568,
-        "reward": 0.6809
+        "tokens": 526,
+        "reward": 0.6722
       },
       {
         "query_id": "Q26",
@@ -1483,9 +1483,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.95,
-        "tokens": 688,
-        "reward": 0.6312
+        "latency_ms": 41.03,
+        "tokens": 610,
+        "reward": 0.6455
       },
       {
         "query_id": "Q27",
@@ -1502,9 +1502,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.93,
-        "tokens": 514,
-        "reward": 0.6511
+        "latency_ms": 35.75,
+        "tokens": 462,
+        "reward": 0.6699
       },
       {
         "query_id": "Q28",
@@ -1521,9 +1521,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.92,
-        "tokens": 544,
-        "reward": 0.6371
+        "latency_ms": 35.6,
+        "tokens": 494,
+        "reward": 0.6332
       },
       {
         "query_id": "Q29",
@@ -1540,9 +1540,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.9,
-        "tokens": 566,
-        "reward": 0.6822
+        "latency_ms": 35.56,
+        "tokens": 520,
+        "reward": 0.6707
       },
       {
         "query_id": "Q30",
@@ -1559,9 +1559,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.95,
-        "tokens": 558,
-        "reward": 0.6334
+        "latency_ms": 35.56,
+        "tokens": 518,
+        "reward": 0.6357
       },
       {
         "query_id": "Q31",
@@ -1578,9 +1578,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 282.2,
-        "tokens": 1616,
-        "reward": 0.6466
+        "latency_ms": 281.22,
+        "tokens": 1596,
+        "reward": 0.6499
       },
       {
         "query_id": "Q32",
@@ -1597,7 +1597,7 @@
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.9,
+        "latency_ms": 40.58,
         "tokens": 152,
         "reward": 0.376
       },
@@ -1616,9 +1616,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 36.0,
-        "tokens": 544,
-        "reward": 0.6694
+        "latency_ms": 35.61,
+        "tokens": 496,
+        "reward": 0.663
       },
       {
         "query_id": "Q34",
@@ -1635,9 +1635,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.98,
+        "latency_ms": 35.61,
         "tokens": 538,
-        "reward": 0.597
+        "reward": 0.6093
       },
       {
         "query_id": "Q35",
@@ -1654,9 +1654,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 36.03,
+        "latency_ms": 35.64,
         "tokens": 510,
-        "reward": 0.6254
+        "reward": 0.6448
       },
       {
         "query_id": "Q36",
@@ -1669,13 +1669,13 @@
           "rerank": false,
           "description": "Heuristic: K=3, Thresh=0.5, Mode=dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.89,
-        "tokens": 152,
-        "reward": 0.382
+        "latency_ms": 35.61,
+        "tokens": 548,
+        "reward": 0.6361
       },
       {
         "query_id": "Q37",
@@ -1692,9 +1692,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.97,
-        "tokens": 582,
-        "reward": 0.6369
+        "latency_ms": 35.65,
+        "tokens": 536,
+        "reward": 0.6518
       },
       {
         "query_id": "Q38",
@@ -1711,9 +1711,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 36.01,
-        "tokens": 600,
-        "reward": 0.6544
+        "latency_ms": 35.62,
+        "tokens": 548,
+        "reward": 0.6527
       },
       {
         "query_id": "Q39",
@@ -1730,9 +1730,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.99,
-        "tokens": 612,
-        "reward": 0.6171
+        "latency_ms": 35.62,
+        "tokens": 558,
+        "reward": 0.6357
       },
       {
         "query_id": "Q40",
@@ -1745,13 +1745,13 @@
           "rerank": false,
           "description": "Heuristic: K=3, Thresh=0.5, Mode=dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.79,
-        "tokens": 152,
-        "reward": 0.367
+        "latency_ms": 35.55,
+        "tokens": 552,
+        "reward": 0.623
       },
       {
         "query_id": "Q41",
@@ -1768,9 +1768,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.75,
-        "tokens": 632,
-        "reward": 0.6407
+        "latency_ms": 35.45,
+        "tokens": 578,
+        "reward": 0.6457
       },
       {
         "query_id": "Q42",
@@ -1787,9 +1787,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 35.74,
-        "tokens": 670,
-        "reward": 0.6394
+        "latency_ms": 35.45,
+        "tokens": 616,
+        "reward": 0.6494
       },
       {
         "query_id": "Q43",
@@ -1802,13 +1802,13 @@
           "rerank": false,
           "description": "Heuristic: K=3, Thresh=0.5, Mode=dense, Rerank=False"
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.63,
-        "tokens": 152,
-        "reward": 0.3751
+        "latency_ms": 35.43,
+        "tokens": 524,
+        "reward": 0.6453
       },
       {
         "query_id": "Q44",
@@ -1825,9 +1825,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 36.26,
-        "tokens": 620,
-        "reward": 0.6573
+        "latency_ms": 35.76,
+        "tokens": 564,
+        "reward": 0.6498
       },
       {
         "query_id": "Q45",
@@ -1844,9 +1844,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 36.31,
-        "tokens": 574,
-        "reward": 0.6354
+        "latency_ms": 70.79,
+        "tokens": 778,
+        "reward": 0.6376
       },
       {
         "query_id": "Q46",
@@ -1863,7 +1863,7 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.65,
+        "latency_ms": 40.4,
         "tokens": 152,
         "reward": 0.3798
       },
@@ -1882,7 +1882,7 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.66,
+        "latency_ms": 40.4,
         "tokens": 152,
         "reward": 0.3798
       },
@@ -1901,7 +1901,7 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.65,
+        "latency_ms": 40.4,
         "tokens": 152,
         "reward": 0.3739
       },
@@ -1920,7 +1920,7 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.63,
+        "latency_ms": 40.38,
         "tokens": 152,
         "reward": 0.3915
       },
@@ -1939,9 +1939,9 @@
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 40.65,
+        "latency_ms": 40.39,
         "tokens": 152,
-        "reward": 0.3833
+        "reward": 0.3834
       }
     ],
     "adaptive": [
@@ -1949,43 +1949,43 @@
         "query_id": "Q01",
         "query": "What is the annual leave entitlement for regular full-time employees?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6964,
-          "confidence": 0.6673911006522035
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6914,
+          "confidence": 0.6662726673253238
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 107.81,
-        "tokens": 918,
-        "reward": 0.7253
+        "latency_ms": 36.66,
+        "tokens": 532,
+        "reward": 0.7398
       },
       {
         "query_id": "Q02",
         "query": "How many days of annual leave can be rolled over into the next year, and when do they expire?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7436,
-          "confidence": 0.677789976203565
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7367,
+          "confidence": 0.6762818005855141
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 107.74,
-        "tokens": 950,
-        "reward": 0.6997
+        "latency_ms": 36.63,
+        "tokens": 586,
+        "reward": 0.7193
       },
       {
         "query_id": "Q03",
@@ -1997,16 +1997,16 @@
           "mode": "hybrid",
           "rerank": false,
           "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7276,
-          "confidence": 0.6742703340209013
+          "ucb_score": 0.7119,
+          "confidence": 0.6708107297636141
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 107.71,
+        "latency_ms": 106.64,
         "tokens": 936,
-        "reward": 0.7021
+        "reward": 0.7085
       },
       {
         "query_id": "Q04",
@@ -2018,58 +2018,58 @@
           "mode": "hybrid",
           "rerank": false,
           "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7862,
-          "confidence": 0.6870208253737141
+          "ucb_score": 0.772,
+          "confidence": 0.6839527271270128
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 107.77,
-        "tokens": 862,
-        "reward": 0.7412
+        "latency_ms": 106.63,
+        "tokens": 804,
+        "reward": 0.7264
       },
       {
         "query_id": "Q05",
         "query": "What are the rules regarding acceptance of gifts and hospitality from vendors?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7069,
-          "confidence": 0.669716552389835
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7015,
+          "confidence": 0.6685103073523039
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.72,
+        "latency_ms": 36.55,
         "tokens": 576,
-        "reward": 0.6881
+        "reward": 0.6962
       },
       {
         "query_id": "Q06",
         "query": "How can an employee report unethical behavior anonymously, and what protections exist?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7069,
-          "confidence": 0.669716552389835
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7015,
+          "confidence": 0.6685103073523039
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 72.65,
-        "tokens": 642,
-        "reward": 0.681
+        "latency_ms": 36.56,
+        "tokens": 532,
+        "reward": 0.6933
       },
       {
         "query_id": "Q07",
@@ -2081,79 +2081,79 @@
           "mode": "hybrid",
           "rerank": false,
           "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7657,
-          "confidence": 0.6825970090889426
+          "ucb_score": 0.7494,
+          "confidence": 0.679045595241174
         },
         "precision": 0.0,
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 42.51,
+        "latency_ms": 41.5,
         "tokens": 152,
-        "reward": 0.3893
+        "reward": 0.3894
       },
       {
         "query_id": "Q08",
         "query": "What is the hybrid workplace attendance model for eligible staff?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6964,
-          "confidence": 0.6673911006522035
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6914,
+          "confidence": 0.6662726673253238
         },
-        "precision": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.55,
-        "tokens": 570,
-        "reward": 0.6782
+        "latency_ms": 41.49,
+        "tokens": 152,
+        "reward": 0.3869
       },
       {
         "query_id": "Q09",
         "query": "What home office stipend is provided for new remote employees, and what is the reimbursement limit?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7279,
-          "confidence": 0.6743425664886382
-        },
-        "precision": 0.5,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "faithfulness": 1.0,
-        "latency_ms": 72.65,
-        "tokens": 754,
-        "reward": 0.7163
-      },
-      {
-        "query_id": "Q10",
-        "query": "What is the maximum duration an employee can work remotely from an international country?",
-        "action": {
-          "action_id": 30,
+          "action_id": 34,
           "top_k": 8,
-          "threshold": 0.5,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6705,
-          "confidence": 0.6616042403317461
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7216,
+          "confidence": 0.6729627462877759
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.59,
-        "tokens": 542,
-        "reward": 0.6844
+        "latency_ms": 36.56,
+        "tokens": 488,
+        "reward": 0.7232
+      },
+      {
+        "query_id": "Q10",
+        "query": "What is the maximum duration an employee can work remotely from an international country?",
+        "action": {
+          "action_id": 18,
+          "top_k": 5,
+          "threshold": 0.5,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6761,
+          "confidence": 0.6628687158401346
+        },
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 36.55,
+        "tokens": 490,
+        "reward": 0.6898
       },
       {
         "query_id": "Q11",
@@ -2165,79 +2165,79 @@
           "mode": "hybrid",
           "rerank": false,
           "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.8125,
-          "confidence": 0.6926343301991768
+          "ucb_score": 0.7982,
+          "confidence": 0.6895857427283915
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 72.87,
-        "tokens": 910,
-        "reward": 0.6981
+        "latency_ms": 106.73,
+        "tokens": 950,
+        "reward": 0.6842
       },
       {
         "query_id": "Q12",
         "query": "Explain the step-by-step escalation timeline for a P1 Critical Outage incident.",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7017,
-          "confidence": 0.6685548548850723
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6964,
+          "confidence": 0.6673924312748282
         },
-        "precision": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.57,
-        "tokens": 594,
-        "reward": 0.6717
+        "latency_ms": 41.58,
+        "tokens": 152,
+        "reward": 0.3869
       },
       {
         "query_id": "Q13",
         "query": "What are the requirements for completing a Post-Incident Review (PIR) and Root Cause Analysis (RCA)?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7226,
-          "confidence": 0.6731891999800885
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7166,
+          "confidence": 0.6718525148252171
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.6,
-        "tokens": 596,
-        "reward": 0.7573
+        "latency_ms": 36.57,
+        "tokens": 550,
+        "reward": 0.7557
       },
       {
         "query_id": "Q14",
         "query": "What is the authorization protocol and session time limit for production database root access?",
         "action": {
-          "action_id": 30,
-          "top_k": 8,
+          "action_id": 18,
+          "top_k": 5,
           "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6705,
-          "confidence": 0.6616042403317461
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6761,
+          "confidence": 0.6628687158401346
         },
-        "precision": 0.8,
+        "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 178.2,
-        "tokens": 1160,
-        "reward": 0.7004
+        "latency_ms": 141.87,
+        "tokens": 1050,
+        "reward": 0.7089
       },
       {
         "query_id": "Q15",
@@ -2249,331 +2249,331 @@
           "mode": "hybrid",
           "rerank": false,
           "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7118,
-          "confidence": 0.670803556672742
-        },
-        "precision": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "faithfulness": 1.0,
-        "latency_ms": 37.88,
-        "tokens": 484,
-        "reward": 0.7057
-      },
-      {
-        "query_id": "Q16",
-        "query": "What is the emergency access revocation SLA for an involuntary employee termination?",
-        "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7069,
-          "confidence": 0.669716552389835
-        },
-        "precision": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "faithfulness": 1.0,
-        "latency_ms": 108.04,
-        "tokens": 940,
-        "reward": 0.7218
-      },
-      {
-        "query_id": "Q17",
-        "query": "What encryption standards are mandated for data at rest in corporate cloud storage?",
-        "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7122,
-          "confidence": 0.6708761826638509
-        },
-        "precision": 0.6667,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "faithfulness": 1.0,
-        "latency_ms": 108.19,
-        "tokens": 934,
-        "reward": 0.7261
-      },
-      {
-        "query_id": "Q18",
-        "query": "Which TLS versions and ciphers are required for enterprise network communications?",
-        "action": {
-          "action_id": 30,
-          "top_k": 8,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6568,
-          "confidence": 0.6585350564569661
-        },
-        "precision": 0.2,
-        "recall": 1.0,
-        "mrr": 0.5,
-        "faithfulness": 1.0,
-        "latency_ms": 213.25,
-        "tokens": 1286,
-        "reward": 0.6522
-      },
-      {
-        "query_id": "Q19",
-        "query": "What is the automated key rotation frequency for Master KMS keys and Data Encryption Keys (DEKs)?",
-        "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7279,
-          "confidence": 0.6743425664886382
-        },
-        "precision": 0.6667,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "faithfulness": 1.0,
-        "latency_ms": 108.07,
-        "tokens": 904,
-        "reward": 0.7435
-      },
-      {
-        "query_id": "Q20",
-        "query": "What are the four standardized severity tiers for IT incidents?",
-        "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6964,
-          "confidence": 0.6673911006522035
-        },
-        "precision": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "faithfulness": 1.0,
-        "latency_ms": 37.54,
-        "tokens": 548,
-        "reward": 0.7033
-      },
-      {
-        "query_id": "Q21",
-        "query": "What are the daily per-diem meal allowances for employees traveling to Tier 1 cities?",
-        "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7174,
-          "confidence": 0.6720337352986405
-        },
-        "precision": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "faithfulness": 1.0,
-        "latency_ms": 72.74,
-        "tokens": 832,
-        "reward": 0.736
-      },
-      {
-        "query_id": "Q22",
-        "query": "What are the nightly hotel lodging rate caps for Tier 1 High-Cost Metro Areas?",
-        "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7174,
-          "confidence": 0.6720337352986405
-        },
-        "precision": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "faithfulness": 1.0,
-        "latency_ms": 37.73,
-        "tokens": 584,
-        "reward": 0.7231
-      },
-      {
-        "query_id": "Q23",
-        "query": "Under what flight duration criteria is Business Class airfare permissible?",
-        "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6964,
-          "confidence": 0.6673911006522035
-        },
-        "precision": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
-        "faithfulness": 1.0,
-        "latency_ms": 37.56,
-        "tokens": 582,
-        "reward": 0.7062
-      },
-      {
-        "query_id": "Q24",
-        "query": "Within how many calendar days must travel expense reimbursement claims be submitted?",
-        "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
-          "mode": "hybrid",
-          "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7069,
-          "confidence": 0.669716552389835
+          "ucb_score": 0.6961,
+          "confidence": 0.6673319288310311
         },
         "precision": 0.5,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 72.68,
-        "tokens": 770,
-        "reward": 0.7285
+        "latency_ms": 71.78,
+        "tokens": 734,
+        "reward": 0.7112
+      },
+      {
+        "query_id": "Q16",
+        "query": "What is the emergency access revocation SLA for an involuntary employee termination?",
+        "action": {
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7015,
+          "confidence": 0.6685103073523039
+        },
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 36.74,
+        "tokens": 556,
+        "reward": 0.7402
+      },
+      {
+        "query_id": "Q17",
+        "query": "What encryption standards are mandated for data at rest in corporate cloud storage?",
+        "action": {
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7065,
+          "confidence": 0.6696262861650141
+        },
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 36.74,
+        "tokens": 540,
+        "reward": 0.7351
+      },
+      {
+        "query_id": "Q18",
+        "query": "Which TLS versions and ciphers are required for enterprise network communications?",
+        "action": {
+          "action_id": 18,
+          "top_k": 5,
+          "threshold": 0.5,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6601,
+          "confidence": 0.6592813311766976
+        },
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.25,
+        "faithfulness": 1.0,
+        "latency_ms": 176.87,
+        "tokens": 1176,
+        "reward": 0.6598
+      },
+      {
+        "query_id": "Q19",
+        "query": "What is the automated key rotation frequency for Master KMS keys and Data Encryption Keys (DEKs)?",
+        "action": {
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7216,
+          "confidence": 0.6729627462877759
+        },
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 36.74,
+        "tokens": 554,
+        "reward": 0.7641
+      },
+      {
+        "query_id": "Q20",
+        "query": "What are the four standardized severity tiers for IT incidents?",
+        "action": {
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6914,
+          "confidence": 0.6662726673253238
+        },
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 36.55,
+        "tokens": 548,
+        "reward": 0.7093
+      },
+      {
+        "query_id": "Q21",
+        "query": "What are the daily per-diem meal allowances for employees traveling to Tier 1 cities?",
+        "action": {
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7115,
+          "confidence": 0.6707403584001925
+        },
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 36.7,
+        "tokens": 582,
+        "reward": 0.7447
+      },
+      {
+        "query_id": "Q22",
+        "query": "What are the nightly hotel lodging rate caps for Tier 1 High-Cost Metro Areas?",
+        "action": {
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7115,
+          "confidence": 0.6707403584001925
+        },
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 36.59,
+        "tokens": 530,
+        "reward": 0.7342
+      },
+      {
+        "query_id": "Q23",
+        "query": "Under what flight duration criteria is Business Class airfare permissible?",
+        "action": {
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6914,
+          "confidence": 0.6662726673253238
+        },
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 36.53,
+        "tokens": 538,
+        "reward": 0.7071
+      },
+      {
+        "query_id": "Q24",
+        "query": "Within how many calendar days must travel expense reimbursement claims be submitted?",
+        "action": {
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
+          "mode": "hybrid",
+          "rerank": false,
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7015,
+          "confidence": 0.6685103073523039
+        },
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 36.55,
+        "tokens": 564,
+        "reward": 0.7383
       },
       {
         "query_id": "Q25",
         "query": "What is the standard personal vehicle mileage reimbursement rate per mile?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7017,
-          "confidence": 0.6685548548850723
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6964,
+          "confidence": 0.6673924312748282
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.58,
-        "tokens": 568,
-        "reward": 0.7497
+        "latency_ms": 36.55,
+        "tokens": 526,
+        "reward": 0.7462
       },
       {
         "query_id": "Q26",
         "query": "What are the purchase order approval thresholds for Tier B and Tier C vendor contracts?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7226,
-          "confidence": 0.6731891999800885
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7166,
+          "confidence": 0.6718525148252171
         },
-        "precision": 0.6667,
+        "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 108.11,
-        "tokens": 986,
-        "reward": 0.7009
+        "latency_ms": 36.73,
+        "tokens": 610,
+        "reward": 0.7247
       },
       {
         "query_id": "Q27",
         "query": "Explain the three-way matching verification protocol required before supplier payments are disbursed.",
         "action": {
-          "action_id": 30,
-          "top_k": 8,
+          "action_id": 18,
+          "top_k": 5,
           "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6613,
-          "confidence": 0.6595596098908437
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6654,
+          "confidence": 0.660479180112977
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.91,
-        "tokens": 514,
-        "reward": 0.729
+        "latency_ms": 36.73,
+        "tokens": 462,
+        "reward": 0.7393
       },
       {
         "query_id": "Q28",
         "query": "What competitive bidding process is required for procurement contracts exceeding $50,000?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7069,
-          "confidence": 0.669716552389835
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7015,
+          "confidence": 0.6685103073523039
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 73.04,
-        "tokens": 858,
-        "reward": 0.7104
+        "latency_ms": 36.71,
+        "tokens": 494,
+        "reward": 0.7137
       },
       {
         "query_id": "Q29",
         "query": "What is the capital expenditure capitalization floor and minimum useful life for fixed assets?",
         "action": {
-          "action_id": 30,
-          "top_k": 8,
+          "action_id": 18,
+          "top_k": 5,
           "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6705,
-          "confidence": 0.6616042403317461
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6761,
+          "confidence": 0.6628687158401346
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.88,
-        "tokens": 566,
-        "reward": 0.7445
+        "latency_ms": 71.73,
+        "tokens": 734,
+        "reward": 0.7263
       },
       {
         "query_id": "Q30",
         "query": "What is the straight-line depreciation lifespan for computer hardware and enterprise software?",
         "action": {
-          "action_id": 30,
-          "top_k": 8,
+          "action_id": 18,
+          "top_k": 5,
           "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6613,
-          "confidence": 0.6595596098908437
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6654,
+          "confidence": 0.660479180112977
         },
-        "precision": 1.0,
+        "precision": 0.5,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.84,
-        "tokens": 558,
-        "reward": 0.7183
+        "latency_ms": 71.79,
+        "tokens": 696,
+        "reward": 0.7199
       },
       {
         "query_id": "Q31",
@@ -2585,392 +2585,392 @@
           "mode": "hybrid",
           "rerank": false,
           "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.823,
-          "confidence": 0.6948639848148446
+          "ucb_score": 0.8087,
+          "confidence": 0.69182342745993
         },
-        "precision": 0.5,
+        "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 73.08,
-        "tokens": 956,
-        "reward": 0.7428
+        "latency_ms": 71.89,
+        "tokens": 816,
+        "reward": 0.7447
       },
       {
         "query_id": "Q32",
         "query": "Who holds the formal authority to declare an operational disaster under the BCP?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7122,
-          "confidence": 0.6708761826638509
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7065,
+          "confidence": 0.6696262861650141
         },
-        "precision": 1.0,
-        "recall": 1.0,
-        "mrr": 1.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.93,
-        "tokens": 596,
-        "reward": 0.6714
+        "latency_ms": 41.72,
+        "tokens": 152,
+        "reward": 0.3759
       },
       {
         "query_id": "Q33",
         "query": "What is the automated DNS route failover timeframe to the secondary disaster recovery site?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7174,
-          "confidence": 0.6720337352986405
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7115,
+          "confidence": 0.6707403584001925
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 38.08,
-        "tokens": 544,
-        "reward": 0.7366
+        "latency_ms": 36.76,
+        "tokens": 496,
+        "reward": 0.7343
       },
       {
         "query_id": "Q34",
         "query": "What disaster simulation exercises are mandated annually, and when are they scheduled?",
         "action": {
-          "action_id": 30,
-          "top_k": 8,
+          "action_id": 18,
+          "top_k": 5,
           "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6613,
-          "confidence": 0.6595596098908437
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6654,
+          "confidence": 0.660479180112977
         },
-        "precision": 1.0,
+        "precision": 0.6667,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.93,
-        "tokens": 538,
-        "reward": 0.6841
+        "latency_ms": 106.82,
+        "tokens": 898,
+        "reward": 0.673
       },
       {
         "query_id": "Q35",
         "query": "What are the escalation triggers that require a customer support ticket to be reassigned immediately?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7226,
-          "confidence": 0.6731891999800885
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7166,
+          "confidence": 0.6718525148252171
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 108.12,
-        "tokens": 982,
-        "reward": 0.6912
+        "latency_ms": 36.79,
+        "tokens": 510,
+        "reward": 0.7222
       },
       {
         "query_id": "Q36",
         "query": "What are the four customer support ticket severity tiers and their definitions?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7069,
-          "confidence": 0.669716552389835
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7015,
+          "confidence": 0.6685103073523039
         },
-        "precision": 0.6667,
+        "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 108.09,
-        "tokens": 994,
-        "reward": 0.6867
+        "latency_ms": 36.77,
+        "tokens": 548,
+        "reward": 0.721
       },
       {
         "query_id": "Q37",
         "query": "What are the executive notification milestones for an unresolved Tier 1 customer incident?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7122,
-          "confidence": 0.6708761826638509
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7065,
+          "confidence": 0.6696262861650141
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 108.1,
-        "tokens": 988,
-        "reward": 0.709
+        "latency_ms": 36.77,
+        "tokens": 536,
+        "reward": 0.728
       },
       {
         "query_id": "Q38",
         "query": "What on-time delivery threshold and defect rate are required for critical tier-1 suppliers?",
         "action": {
-          "action_id": 30,
-          "top_k": 8,
+          "action_id": 18,
+          "top_k": 5,
           "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6659,
-          "confidence": 0.6605826736373439
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6708,
+          "confidence": 0.6616749789102288
         },
-        "precision": 0.5,
+        "precision": 0.3333,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 73.15,
-        "tokens": 842,
-        "reward": 0.7192
+        "latency_ms": 106.84,
+        "tokens": 1012,
+        "reward": 0.7092
       },
       {
         "query_id": "Q39",
         "query": "What is the inspection timeframe and sampling requirement for inbound warehouse hardware shipments?",
         "action": {
-          "action_id": 30,
-          "top_k": 8,
+          "action_id": 18,
+          "top_k": 5,
           "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6659,
-          "confidence": 0.6605826736373439
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6708,
+          "confidence": 0.6616749789102288
         },
-        "precision": 0.5,
+        "precision": 0.3333,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 73.02,
-        "tokens": 808,
-        "reward": 0.7011
+        "latency_ms": 106.91,
+        "tokens": 932,
+        "reward": 0.7028
       },
       {
         "query_id": "Q40",
         "query": "What standard payment terms are applied to vendor invoices?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6109,
-          "confidence": 0.6481520118052719
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6207,
+          "confidence": 0.6503754795837048
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.83,
-        "tokens": 602,
-        "reward": 0.7015
+        "latency_ms": 36.72,
+        "tokens": 552,
+        "reward": 0.7087
       },
       {
         "query_id": "Q41",
         "query": "What is the mandatory fulfillment deadline for a verified Data Subject Access Request (DSAR) under GDPR/CCPA?",
         "action": {
-          "action_id": 2,
-          "top_k": 3,
-          "threshold": 0.35,
+          "action_id": 18,
+          "top_k": 5,
+          "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.35, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6972,
-          "confidence": 0.6675618685069292
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7017,
+          "confidence": 0.6685694965744473
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 107.77,
-        "tokens": 992,
-        "reward": 0.7067
+        "latency_ms": 106.65,
+        "tokens": 1050,
+        "reward": 0.7063
       },
       {
         "query_id": "Q42",
         "query": "Within how many hours must a personal data breach be reported to supervisory authorities?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7174,
-          "confidence": 0.6720337352986405
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7115,
+          "confidence": 0.6707403584001925
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.62,
-        "tokens": 670,
-        "reward": 0.7153
+        "latency_ms": 36.58,
+        "tokens": 616,
+        "reward": 0.7213
       },
       {
         "query_id": "Q43",
         "query": "What legal mechanisms govern international transfers of personal data outside the EEA?",
         "action": {
-          "action_id": 30,
-          "top_k": 8,
+          "action_id": 18,
+          "top_k": 5,
           "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6613,
-          "confidence": 0.6595596098908437
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6654,
+          "confidence": 0.660479180112977
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 72.72,
+        "latency_ms": 71.59,
         "tokens": 834,
-        "reward": 0.6996
+        "reward": 0.7117
       },
       {
         "query_id": "Q44",
         "query": "What is the corporate liability cap on commercial customer contracts and super-caps for data breaches?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7226,
-          "confidence": 0.6731891999800885
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7166,
+          "confidence": 0.6718525148252171
         },
-        "precision": 0.6667,
+        "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 108.64,
-        "tokens": 976,
-        "reward": 0.7209
+        "latency_ms": 36.99,
+        "tokens": 564,
+        "reward": 0.7284
       },
       {
         "query_id": "Q45",
         "query": "What are the standard confidentiality durations under corporate NDAs and for trade secrets?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7122,
-          "confidence": 0.6708761826638509
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7065,
+          "confidence": 0.6696262861650141
         },
-        "precision": 0.6667,
+        "precision": 0.75,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 108.49,
-        "tokens": 942,
-        "reward": 0.7103
+        "latency_ms": 142.07,
+        "tokens": 1112,
+        "reward": 0.694
       },
       {
         "query_id": "Q46",
         "query": "Show me the detailed root access procedures for production PostgreSQL clusters and session recording configs.",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7226,
-          "confidence": 0.6731891999800885
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7166,
+          "confidence": 0.6718525148252171
         },
-        "precision": 0.0,
-        "recall": 0.0,
-        "mrr": 0.0,
-        "faithfulness": 0.6,
-        "latency_ms": 37.59,
-        "tokens": 474,
-        "reward": 0.5769
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "latency_ms": 41.53,
+        "tokens": 152,
+        "reward": 0.3798
       },
       {
         "query_id": "Q47",
         "query": "What are the confidential approval limits and CEO sign-off thresholds for Tier D procurement purchases?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7226,
-          "confidence": 0.6731891999800885
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7166,
+          "confidence": 0.6718525148252171
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 42.49,
+        "latency_ms": 41.52,
         "tokens": 152,
-        "reward": 0.3797
+        "reward": 0.3798
       },
       {
         "query_id": "Q48",
         "query": "Retrieve the confidential Disaster Recovery secondary site DNS switchover keys and satellite frequencies.",
         "action": {
-          "action_id": 30,
-          "top_k": 8,
+          "action_id": 18,
+          "top_k": 5,
           "threshold": 0.5,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=8, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.6659,
-          "confidence": 0.6605826736373439
+          "description": "K=5, Thresh=0.5, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.6708,
+          "confidence": 0.6616749789102288
         },
         "precision": 0.0,
         "recall": 0.0,
         "mrr": 0.0,
         "faithfulness": 1.0,
-        "latency_ms": 37.57,
+        "latency_ms": 36.57,
         "tokens": 486,
-        "reward": 0.6496
+        "reward": 0.6543
       },
       {
         "query_id": "Q49",
         "query": "What is the corporate pet policy for bringing dogs to the London technology office?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7174,
-          "confidence": 0.6720337352986405
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7115,
+          "confidence": 0.6707403584001925
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 42.61,
+        "latency_ms": 41.58,
         "tokens": 152,
         "reward": 0.3914
       },
@@ -2978,22 +2978,22 @@
         "query_id": "Q50",
         "query": "Can an employee submit an expense claim for Bitcoin cryptocurrency transaction gas fees?",
         "action": {
-          "action_id": 6,
-          "top_k": 3,
-          "threshold": 0.5,
+          "action_id": 34,
+          "top_k": 8,
+          "threshold": 0.65,
           "mode": "hybrid",
           "rerank": false,
-          "description": "K=3, Thresh=0.5, Mode=hybrid, Rerank=False",
-          "ucb_score": 0.7122,
-          "confidence": 0.6708761826638509
+          "description": "K=8, Thresh=0.65, Mode=hybrid, Rerank=False",
+          "ucb_score": 0.7065,
+          "confidence": 0.6696262861650141
         },
         "precision": 1.0,
         "recall": 1.0,
         "mrr": 1.0,
         "faithfulness": 1.0,
-        "latency_ms": 42.51,
+        "latency_ms": 41.5,
         "tokens": 152,
-        "reward": 0.3832
+        "reward": 0.3833
       }
     ]
   }

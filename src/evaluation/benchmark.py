@@ -114,8 +114,17 @@ class CorporateRAGPipeline:
 
 
 def run_benchmark(docs_dir: str, queries_path: str, output_json_path: str) -> Dict[str, Any]:
-    with open(queries_path, "r", encoding="utf-8") as f:
-        queries = json.load(f)
+    if queries_path.lower().endswith(".csv"):
+        import pandas as pd
+        df_q = pd.read_csv(queries_path)
+        queries = df_q.to_dict(orient="records")
+        for q in queries:
+            facts = q.get("expected_facts", "")
+            if isinstance(facts, str):
+                q["expected_facts"] = [x.strip() for x in facts.split("|") if x.strip()]
+    else:
+        with open(queries_path, "r", encoding="utf-8") as f:
+            queries = json.load(f)
 
     pipeline = CorporateRAGPipeline(docs_dir)
 

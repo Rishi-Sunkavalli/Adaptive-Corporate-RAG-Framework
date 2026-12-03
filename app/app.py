@@ -29,8 +29,8 @@ DOCS_DIR = os.path.join(BASE_DIR, "data", "documents")
 
 @st.cache_resource
 def load_pipeline():
-    # Load knowledge base from the unified dataset or document directory
-    target_path = os.path.join(DATASETS_DIR, "enterprise_knowledge_corpus.json")
+    # Load knowledge base from the CSV dataset or document directory
+    target_path = os.path.join(DATASETS_DIR, "enterprise_kb_dataset.csv")
     if not os.path.exists(target_path):
         target_path = os.path.join(BASE_DIR, "data", "corporate_documents")
     return CorporateRAGPipeline(target_path)
@@ -171,13 +171,12 @@ with tab_chat:
 with tab_datasets:
     st.subheader("📦 Enterprise Knowledge Datasets & Benchmarks")
     st.markdown("""
-    This project incorporates comprehensive, multi-departmental corporate datasets published in industry-standard formats:
-    **JSON**, **JSONL**, **CSV**, **Apache Parquet**, and native enterprise document formats (**Word DOCX** and **Adobe PDF**).
+    This project incorporates comprehensive, multi-departmental corporate datasets stored in **CSV** format
+    alongside source enterprise policy documents (**Word DOCX**, **Adobe PDF**, and **TXT**).
     """)
 
     csv_path = os.path.join(DATASETS_DIR, "enterprise_kb_dataset.csv")
-    parquet_path = os.path.join(DATASETS_DIR, "enterprise_kb_dataset.parquet")
-    qa_path = os.path.join(DATASETS_DIR, "qa_benchmark_dataset.json")
+    qa_path = os.path.join(DATASETS_DIR, "qa_benchmark_dataset.csv")
 
     col_d1, col_d2, col_d3, col_d4 = st.columns(4)
     with col_d1:
@@ -191,7 +190,7 @@ with tab_datasets:
 
     st.divider()
 
-    subtab_kb, subtab_qa, subtab_files = st.tabs(["📑 Knowledge Base Table (CSV / Parquet)", "🎯 QA Benchmark Dataset", "📁 Native Document Files (DOCX & PDF)"])
+    subtab_kb, subtab_qa, subtab_files = st.tabs(["📑 Knowledge Base Table (CSV)", "🎯 QA Benchmark Dataset (CSV)", "📁 Native Document Files (DOCX & PDF)"])
 
     with subtab_kb:
         if os.path.exists(csv_path):
@@ -235,9 +234,7 @@ with tab_datasets:
 
     with subtab_qa:
         if os.path.exists(qa_path):
-            with open(qa_path, "r") as f:
-                qa_data = json.load(f)
-            df_qa = pd.DataFrame(qa_data)
+            df_qa = pd.read_csv(qa_path)
             
             q_col1, q_col2 = st.columns([1, 2])
             with q_col1:

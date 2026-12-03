@@ -7,13 +7,11 @@ Generates comprehensive corporate datasets across 5 enterprise domains:
 4. Operations & Business Continuity (OPS)
 5. Legal, Contracts & Regulatory Governance (LEGAL)
 
-Outputs structured datasets in multiple formats:
-- JSON & JSONL (data/datasets/enterprise_knowledge_corpus.json & .jsonl)
-- CSV (data/datasets/enterprise_kb_dataset.csv)
-- Apache Parquet (data/datasets/enterprise_kb_dataset.parquet)
-- Departmental JSON bundles (data/datasets/departments/*.json)
-- Multi-format enterprise files (.docx, .pdf, .txt) under data/documents/
-- Expanded 50-Query QA Benchmark Dataset (qa_benchmark_dataset.json & .csv)
+Outputs structured datasets strictly in CSV format alongside source enterprise files:
+- Master CSV Corpus (data/datasets/enterprise_kb_dataset.csv)
+- Departmental CSV bundles (data/datasets/departments/*_policies_dataset.csv)
+- Multi-format enterprise source files (.docx, .pdf, .txt) under data/documents/
+- Expanded 50-Query QA Benchmark Dataset CSV (qa_benchmark_dataset.csv & data/test_queries.csv)
 """
 
 import os
@@ -1275,23 +1273,10 @@ QA_BENCHMARK_QUERIES = [
     }
 ]
 
-def generate_json_and_csv_datasets():
-    print("📦 Generating JSON, JSONL, CSV, and Apache Parquet datasets...")
-    
-    # 1. Full JSON corpus
-    json_path = os.path.join(DATASETS_DIR, "enterprise_knowledge_corpus.json")
-    with open(json_path, "w", encoding="utf-8") as f:
-        json.dump(ENTERPRISE_DOCUMENTS, f, indent=2)
-    print(f"  ✓ Saved JSON dataset: {json_path}")
+def generate_csv_datasets():
+    print("📦 Generating structured CSV datasets (Knowledge Base, Department CSVs, QA Benchmark CSV)...")
 
-    # 2. JSONL corpus
-    jsonl_path = os.path.join(DATASETS_DIR, "enterprise_knowledge_corpus.jsonl")
-    with open(jsonl_path, "w", encoding="utf-8") as f:
-        for doc in ENTERPRISE_DOCUMENTS:
-            f.write(json.dumps(doc) + "\n")
-    print(f"  ✓ Saved JSONL dataset: {jsonl_path}")
-
-    # 3. Flattened Tabular Dataset (CSV & Parquet)
+    # 1. Master Flattened Tabular Dataset (CSV)
     flat_rows = []
     for doc in ENTERPRISE_DOCUMENTS:
         for sec in doc["sections"]:
@@ -1304,48 +1289,44 @@ def generate_json_and_csv_datasets():
                 "version": doc["version"],
                 "effective_date": doc["effective_date"],
                 "owner": doc["owner"],
+                "allowed_roles": ", ".join(doc["allowed_roles"]),
                 "section_number": sec["section_number"],
                 "section_title": sec["section_title"],
                 "content": sec["content"],
                 "key_entities": ", ".join(sec["key_entities"]),
                 "word_count": len(sec["content"].split())
             })
-    
+
     df = pd.DataFrame(flat_rows)
     csv_path = os.path.join(DATASETS_DIR, "enterprise_kb_dataset.csv")
     df.to_csv(csv_path, index=False, encoding="utf-8")
-    print(f"  ✓ Saved CSV dataset ({len(df)} rows): {csv_path}")
+    print(f"  ✓ Saved Master CSV dataset ({len(df)} rows): {csv_path}")
 
-    parquet_path = os.path.join(DATASETS_DIR, "enterprise_kb_dataset.parquet")
-    df.to_parquet(parquet_path, index=False, engine="pyarrow")
-    print(f"  ✓ Saved Apache Parquet dataset: {parquet_path}")
-
-    # 4. Departmental JSON Datasets
-    depts = set(doc["department"] for doc in ENTERPRISE_DOCUMENTS)
+    # 2. Departmental CSV Datasets
+    depts = sorted(set(doc["department"] for doc in ENTERPRISE_DOCUMENTS))
     for dept in depts:
-        dept_docs = [d for d in ENTERPRISE_DOCUMENTS if d["department"] == dept]
-        dept_filename = f"{dept.lower()}_policies_dataset.json"
+        dept_df = df[df["department"] == dept]
+        dept_filename = f"{dept.lower()}_policies_dataset.csv"
         dept_path = os.path.join(DEPTS_DIR, dept_filename)
-        with open(dept_path, "w", encoding="utf-8") as f:
-            json.dump(dept_docs, f, indent=2)
-        print(f"  ✓ Saved Department dataset ({dept}): {dept_path}")
+        dept_df.to_csv(dept_path, index=False, encoding="utf-8")
+        print(f"  ✓ Saved Department CSV dataset ({dept}, {len(dept_df)} rows): {dept_path}")
 
-    # 5. QA Benchmark Dataset (JSON & CSV)
-    qa_json_path = os.path.join(DATASETS_DIR, "qa_benchmark_dataset.json")
-    with open(qa_json_path, "w", encoding="utf-8") as f:
-        json.dump(QA_BENCHMARK_QUERIES, f, indent=2)
-    print(f"  ✓ Saved QA Benchmark JSON ({len(QA_BENCHMARK_QUERIES)} queries): {qa_json_path}")
+    # 3. QA Benchmark Dataset (CSV Only)
+    qa_rows = []
+    for q in QA_BENCHMARK_QUERIES:
+        row = q.copy()
+        if isinstance(row.get("expected_facts"), list):
+            row["expected_facts"] = " | ".join(row["expected_facts"])
+        qa_rows.append(row)
 
-    # Also keep data/test_queries.json updated for backward compatibility
-    root_qa_path = os.path.join(BASE_DIR, "data", "test_queries.json")
-    with open(root_qa_path, "w", encoding="utf-8") as f:
-        json.dump(QA_BENCHMARK_QUERIES, f, indent=2)
-    print(f"  ✓ Updated Root Test Queries: {root_qa_path}")
-
-    df_qa = pd.DataFrame(QA_BENCHMARK_QUERIES)
+    df_qa = pd.DataFrame(qa_rows)
     qa_csv_path = os.path.join(DATASETS_DIR, "qa_benchmark_dataset.csv")
     df_qa.to_csv(qa_csv_path, index=False, encoding="utf-8")
-    print(f"  ✓ Saved QA Benchmark CSV: {qa_csv_path}")
+    print(f"  ✓ Saved QA Benchmark CSV ({len(df_qa)} queries): {qa_csv_path}")
+
+    root_qa_csv_path = os.path.join(BASE_DIR, "data", "test_queries.csv")
+    df_qa.to_csv(root_qa_csv_path, index=False, encoding="utf-8")
+    print(f"  ✓ Saved Root Test Queries CSV: {root_qa_csv_path}")
 
 
 def generate_docx_document(doc_data: Dict[str, Any], output_path: str):
@@ -1546,7 +1527,7 @@ def main():
     print("=" * 70)
     print("🚀 ENTERPRISE DATASET COMPILATION SUITE")
     print("=" * 70)
-    generate_json_and_csv_datasets()
+    generate_csv_datasets()
     generate_document_files()
     print("=" * 70)
     print("✅ All enterprise datasets successfully compiled and stored!")

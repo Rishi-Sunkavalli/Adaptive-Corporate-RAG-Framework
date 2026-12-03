@@ -13,8 +13,8 @@ from src.evaluation.benchmark import run_benchmark
 
 def main():
     base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-    docs_dir = os.path.join(base_dir, "data", "corporate_documents")
-    queries_path = os.path.join(base_dir, "data", "test_queries.json")
+    docs_dir = os.path.join(base_dir, "data", "datasets", "enterprise_kb_dataset.csv")
+    queries_path = os.path.join(base_dir, "data", "test_queries.csv")
     output_path = os.path.join(base_dir, "data", "benchmark_results.json")
 
     print(f"🚀 Running Corporate RAG Benchmark across Fixed, Heuristic, and RL-Adaptive models...")

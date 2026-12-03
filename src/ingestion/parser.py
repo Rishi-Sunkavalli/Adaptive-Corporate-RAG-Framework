@@ -194,6 +194,8 @@ class CorporateDocumentParser:
             security_clearance = str(first_row.get("security_clearance", "Internal"))
             category = str(first_row.get("category", "Enterprise Policy"))
             owner = str(first_row.get("owner", "Corporate Directorate"))
+            allowed_roles_raw = str(first_row.get("allowed_roles", ""))
+            allowed_roles = [r.strip() for r in allowed_roles_raw.split(",") if r.strip()]
 
             body_parts = []
             for _, row in group.iterrows():
@@ -211,6 +213,7 @@ class CorporateDocumentParser:
                     "security_clearance": security_clearance,
                     "category": category,
                     "owner": owner,
+                    "allowed_roles": allowed_roles,
                     "filepath": filepath,
                     "format": "csv"
                 },
@@ -396,17 +399,16 @@ class CorporateDocumentParser:
         # If it's a directory:
         parsed_by_doc_id: Dict[str, Dict[str, Any]] = {}
         
-        # Check if an enterprise JSON dataset exists inside or nearby
-        primary_json = os.path.join(path, "datasets", "enterprise_knowledge_corpus.json")
-        if not os.path.exists(primary_json):
-            # Check data/datasets/ relative to path
+        # Check if an enterprise CSV dataset exists inside or nearby
+        primary_csv = os.path.join(path, "datasets", "enterprise_kb_dataset.csv")
+        if not os.path.exists(primary_csv):
             base = os.path.dirname(path) if not path.endswith("data") else path
-            candidate = os.path.join(base, "datasets", "enterprise_knowledge_corpus.json")
+            candidate = os.path.join(base, "datasets", "enterprise_kb_dataset.csv")
             if os.path.exists(candidate):
-                primary_json = candidate
+                primary_csv = candidate
 
-        if os.path.exists(primary_json):
-            docs = cls.parse_json_dataset(primary_json)
+        if os.path.exists(primary_csv):
+            docs = cls.parse_csv_dataset(primary_csv)
             for d in docs:
                 parsed_by_doc_id[d["metadata"]["doc_id"]] = d
             return list(parsed_by_doc_id.values())
